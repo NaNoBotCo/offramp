@@ -1134,6 +1134,38 @@
    "confidence": "confirmed",
    "title_th": "OFAC ขยายการคว่ำบาตร Prince Group ไปถึงบริษัทที่ตั้งอยู่ในไทย",
    "what_th": "OFAC และ FinCEN ขึ้นบัญชีบุคคลเพิ่มอีก 9 ราย และนิติบุคคล 26 แห่งที่เชื่อมโยงกับ Prince Group รวมถึง White Horse Hotel Management Group Co., Ltd. ซึ่งตั้งอยู่ในไทย"
+  },
+  {
+   "date": "2026-11-20",
+   "title": "Chiang Mai exchange shop turned scam cash into USDT",
+   "what": "The Cyber Crime Investigation Bureau says four victims of a fake share scheme lost 9,435,607.97 baht through 24 mule accounts; the cash was drawn out at once and a broker turned it into USDT for about 2% to 3%; the boss's wallet turned over more than 2,749,566 USDT (above 92 million baht). Searches on 10 November; the boss had left Thailand; charges under the Foreign Business Act.",
+   "title_th": "ร้านแลกเงินเชียงใหม่แปลงเงินกลโกงเป็น USDT",
+   "what_th": "บช.สอท. แถลงว่าผู้เสียหายสี่รายจากการหลอกลงทุนหุ้นเสียเงิน 9,435,607.97 บาท ผ่านบัญชีม้า 24 บัญชี เงินถูกถอนเป็นเงินสดทันที แล้วนายหน้าแลกเป็น USDT คิดค่าธรรมเนียมราว 2-3% กระเป๋าของหัวหน้าขบวนการมีเงินหมุนเวียนกว่า 2,749,566 USDT (กว่า 92 ล้านบาท) ค้นเมื่อ 10 พฤศจิกายน หัวหน้าขบวนการหนีออกนอกประเทศแล้ว แจ้งข้อหาตามกฎหมายการประกอบธุรกิจของคนต่างด้าว",
+   "sources": [
+    {
+     "title": "ตร.ไซเบอร์ ทลายแก๊งนอมินีร้านแลกเงินฟอกเงินสแกมเมอร์เป็นคริปโตส่งบอสชาวจีน",
+     "url": "https://www.thairath.co.th/news/crime/2973731",
+     "publisher": "ไทยรัฐออนไลน์",
+     "date": "2026-11-20"
+    }
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "date": "2026-11-27",
+   "title": "Pattaya USDT exchange base: about 200 million baht a month",
+   "what": "Provincial Police Region 2 search a house in Pattaya and a Jomtien condominium and arrest six Chinese nationals; police estimate about 200 million baht a month of USDT exchange, police believe part of it came from fraud and online gambling networks; most victims are in China.",
+   "title_th": "ฐานแลก USDT ที่พัทยา เงินหมุนเวียนราวเดือนละ 200 ล้านบาท",
+   "what_th": "ตำรวจภูธรภาค 2 ค้นบ้านในพัทยาและคอนโดย่านจอมเทียน จับชาวจีน 6 คน ตำรวจประเมินเงินหมุนเวียนจากการแลก USDT ราวเดือนละ 200 ล้านบาท เชื่อว่าส่วนหนึ่งมาจากเครือข่ายสแกมเมอร์และพนันออนไลน์ ผู้เสียหายส่วนใหญ่อยู่ในจีน",
+   "sources": [
+    {
+     "title": "ค้นบ้านหรู-คอนโดฯ พัทยา จับ 6 ชาวจีนเอี่ยวสแกมเมอร์-พนันออนไลน์",
+     "url": "https://www.thaipbs.or.th/news/content/573439",
+     "publisher": "Thai PBS",
+     "date": "2026-11-28"
+    }
+   ],
+   "confidence": "reported"
   }
  ],
  "channels": [
