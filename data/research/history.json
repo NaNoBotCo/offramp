@@ -2208,6 +2208,30 @@
     }
    ],
    "confidence": "confirmed"
+  },
+  {
+   "date": "2026-11-13",
+   "era": "now",
+   "title": "WORPT: crypto to baht at PromptPay for foreign visitors",
+   "title_th": "WORPT: แลกคริปโตเป็นบาท จ่ายผ่านพร้อมเพย์ สำหรับชาวต่างชาติ",
+   "what": "Wipay and Waan Exchange launch WORPT under the SEC's TouristDigiPay sandbox: foreign visitors convert USDT or USDC to baht and pay at Thai QR PromptPay codes without a Thai bank account. Waanx was approved on 25 September 2026, a year after the SEC opened the sandbox expecting services from the fourth quarter of 2025. The firms aim for about 150,000 active users and about 15,000 million baht of spending over 18 months.",
+   "what_th": "WiPay และวาฬ เอ็กเชนจ์ เปิดตัว WORPT ภายใต้ sandbox TouristDigiPay ของ ก.ล.ต. ให้ชาวต่างชาติแลก USDT หรือ USDC เป็นเงินบาท แล้วจ่ายผ่าน Thai QR พร้อมเพย์โดยไม่ต้องมีบัญชีธนาคารไทย Waanx ได้รับอนุมัติเมื่อ 25 กันยายน 2569 หนึ่งปีหลัง ก.ล.ต. เปิดโครงการโดยคาดว่าจะเริ่มให้บริการในไตรมาสสี่ของปี 2568 บริษัทตั้งเป้าผู้ใช้งานราว 150,000 ราย และเงินใช้จ่ายราว 15,000 ล้านบาทใน 18 เดือน",
+   "thailand": true,
+   "sources": [
+    {
+     "title": "เปิดตัวแอปพลิเคชัน “WORPT” ปลดล็อกกำลังซื้อทั่วโลกสู่เศรษฐกิจไทย ด้วยการแปลงคริปโทฯ เป็นเงินบาท",
+     "url": "https://www.dailynews.co.th/news/6355895/",
+     "publisher": "เดลินิวส์",
+     "date": "2026-11-13"
+    },
+    {
+     "title": "SEC launches TouristDigiPay, business operator applications start 25 September 2025",
+     "url": "https://www.sec.or.th/EN/Pages/News_Detail.aspx?NewsNo=244&NewsYear=2025&Lang=EN",
+     "publisher": "Securities and Exchange Commission, Thailand",
+     "date": "2025-09-25"
+    }
+   ],
+   "confidence": "confirmed"
   }
  ],
  "prices": [
