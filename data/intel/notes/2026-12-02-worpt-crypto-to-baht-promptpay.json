@@ -1,0 +1,74 @@
+{
+ "id": "2026-12-02-worpt-crypto-to-baht-promptpay",
+ "date": "2026-12-02",
+ "order": 1,
+ "kind": "bank",
+ "title_en": "Crypto to baht at a PromptPay QR, no Thai bank account: the SEC sandbox's first app, a year late",
+ "title_th": "แลกคริปโตเป็นบาท จ่ายผ่าน QR พร้อมเพย์โดยไม่ต้องมีบัญชีธนาคารไทย: sandbox ของ ก.ล.ต. ได้แอปช้ากว่ากำหนดหนึ่งปี",
+ "dek_en": "WORPT turns a foreign visitor's USDT or USDC into baht and pays at a PromptPay QR code. The SEC expected services from late 2025; the app launched on 13 November 2026, aiming for about 15,000 million baht in 18 months.",
+ "dek_th": "WORPT แปลง USDT หรือ USDC ของชาวต่างชาติที่มาเที่ยวไทยเป็นเงินบาท แล้วจ่ายผ่าน QR พร้อมเพย์ ก.ล.ต. คาดว่าจะเริ่มให้บริการได้ปลายปี 2568 แต่แอปเปิดตัวเมื่อ 13 พฤศจิกายน 2569 ตั้งเป้าเงินใช้จ่ายราว 15,000 ล้านบาทใน 18 เดือน",
+ "body_en": [
+  "On 13 November 2026 Wipay and Waan Exchange (Waanx) launched WORPT, an app that lets a foreign visitor turn USDT or USDC into baht and pay at a Thai QR PromptPay code without a Thai bank account. Waanx, a digital asset exchange and broker licensed by the Thai SEC, does the conversion. Wipay, an e-money firm licensed by the Bank of Thailand, carries the baht balance; e-money is a baht balance stored in an app, like a prepaid wallet. The shop receives baht, never crypto. A Visa prepaid card is planned. Tether, the issuer of USDT, backs the app, and The Mall Group sat on the launch panel.",
+  "The SEC opened TouristDigiPay, a sandbox (a trial run under set limits and close watch), on 25 September 2025, with rules in force from 24 September, and took applications until 26 December 2025. It expected services to start in the fourth quarter of 2025. An applicant has to be an SEC-licensed exchange, broker or dealer joined to an e-money provider, may serve only foreign visitors staying in Thailand for a while, has to check the source of the crypto it turns into baht, and gets up to 18 months from approval. Waanx was approved on 25 September 2026, a year to the day after the launch, so its window runs to about 25 March 2028.",
+  "The numbers are the firms' own, from the launch release: about 150,000 active users, about 15,000 million baht spent in Thailand over 18 months, and about 1,950 million baht of that reaching small businesses. That is about 100,000 baht per user, or about 830 million baht a month. The same release cites a Ministry of Finance estimate for the whole scheme: about 35 million foreign visitors spending 5,000 baht more each, 170,000 to 175,000 million baht in all."
+ ],
+ "body_th": [
+  "วันที่ 13 พฤศจิกายน 2569 บริษัท ไวเพย์ (WiPay) และบริษัท วาฬ เอ็กเชนจ์ (Waanx) เปิดตัวแอป WORPT ให้ชาวต่างชาติที่มาเที่ยวไทยแลก USDT หรือ USDC เป็นเงินบาท แล้วสแกนจ่ายผ่าน Thai QR พร้อมเพย์ได้ โดยไม่ต้องมีบัญชีธนาคารไทย Waanx เป็นศูนย์ซื้อขายและนายหน้าสินทรัพย์ดิจิทัลที่ได้รับใบอนุญาตจาก ก.ล.ต. ทำหน้าที่แลกเหรียญเป็นบาท ส่วน WiPay เป็นผู้ให้บริการเงินอิเล็กทรอนิกส์ (e-Money) ที่ได้รับอนุญาตจากธนาคารแห่งประเทศไทย ดูแลเงินบาท e-Money คือยอดเงินบาทที่เก็บในแอป คล้ายกระเป๋าเงินแบบเติมเงิน ร้านค้าได้รับเงินบาท ไม่ได้รับคริปโต มีแผนออกบัตร Visa Prepaid แอปนี้ได้รับการสนับสนุนจาก Tether ผู้ออกเหรียญ USDT และมีผู้บริหารจากเดอะมอลล์ กรุ๊ป ร่วมวงเสวนาในงานเปิดตัว",
+  "ก.ล.ต. เปิดโครงการ TouristDigiPay ซึ่งเป็น sandbox หรือการทดลองให้บริการภายใต้เงื่อนไขที่กำหนดและการกำกับใกล้ชิด เมื่อ 25 กันยายน 2568 หลักเกณฑ์มีผลตั้งแต่ 24 กันยายน และเปิดรับสมัครถึง 26 ธันวาคม 2568 โดยคาดว่าจะเริ่มให้บริการได้ในไตรมาสสี่ของปี 2568 ผู้สมัครต้องเป็นศูนย์ซื้อขาย นายหน้า หรือผู้ค้าสินทรัพย์ดิจิทัลที่มีใบอนุญาตจาก ก.ล.ต. และเชื่อมกับผู้ให้บริการ e-Money ให้บริการได้เฉพาะชาวต่างชาติที่พำนักในไทยชั่วคราว ต้องตรวจสอบที่มาของคริปโตที่นำมาแลกเป็นบาท และทดลองให้บริการได้ไม่เกิน 18 เดือนนับจากวันที่ได้รับอนุมัติ Waanx ได้รับอนุมัติเมื่อ 25 กันยายน 2569 ครบหนึ่งปีพอดีหลังเปิดโครงการ ช่วงทดลองจึงสิ้นสุดราว 25 มีนาคม 2571",
+  "ตัวเลขทั้งหมดเป็นของบริษัทเอง จากข่าวเปิดตัว: ผู้ใช้งานราว 150,000 ราย เงินใช้จ่ายในไทยราว 15,000 ล้านบาทใน 18 เดือน และราว 1,950 ล้านบาทในจำนวนนี้ไปถึงธุรกิจขนาดกลางและขนาดย่อม คิดเป็นราว 100,000 บาทต่อผู้ใช้หนึ่งราย หรือราว 830 ล้านบาทต่อเดือน ข่าวเดียวกันอ้างการประเมินของกระทรวงการคลังสำหรับทั้งโครงการ: ชาวต่างชาติราว 35 ล้านคน ใช้จ่ายเพิ่มคนละ 5,000 บาท รวม 170,000 ถึง 175,000 ล้านบาท"
+ ],
+ "shape": "steps",
+ "speed": "months",
+ "read_en": "Step by step, in months: the sandbox opened in September 2025, applications closed in December 2025, an approval came in September 2026, the app in November, a card later. The guess: spending through the app runs well under the firms' 830 million baht a month in its first months, and more licensed exchanges join e-money firms in the sandbox through 2027. It rests on three things. The target asks each active user to spend about 100,000 baht, twenty times the 5,000 baht more per visitor in the ministry's estimate. The service is open only to foreign visitors staying for a while, not to foreigners who live here. And the sandbox takes any licensed exchange with an e-money partner, so a working first route invites the next. The next numbers to set beside these: WORPT's own user count, a second approved firm, and what the SEC decides as March 2028 nears.",
+ "read_th": "ทีละขั้น ในหลักเดือน: sandbox เปิดเดือนกันยายน 2568 ปิดรับสมัครธันวาคม 2568 อนุมัติกันยายน 2569 แอปเปิดตัวพฤศจิกายน และบัตรจะตามมา การคาดเดา: ในช่วงแรกเงินที่ใช้จ่ายผ่านแอปจะต่ำกว่าเป้า 830 ล้านบาทต่อเดือนของบริษัทอยู่มาก และจะมีศูนย์ซื้อขายที่มีใบอนุญาตจับคู่กับผู้ให้บริการ e-Money เข้าร่วม sandbox เพิ่มขึ้นตลอดปี 2570 การคาดเดานี้วางอยู่บนสามเรื่อง หนึ่ง เป้าของบริษัทต้องให้ผู้ใช้แต่ละรายใช้จ่ายราว 100,000 บาท ยี่สิบเท่าของ 5,000 บาทที่ชาวต่างชาติใช้เพิ่มต่อคนในการประเมินของกระทรวง สอง บริการนี้เปิดเฉพาะชาวต่างชาติที่มาพำนักชั่วคราว ไม่รวมชาวต่างชาติที่อาศัยอยู่ในไทย สาม sandbox นี้รับศูนย์ซื้อขายที่มีใบอนุญาตทุกแห่งที่มีคู่ค้า e-Money เส้นทางแรกที่ใช้ได้จริงจึงเปิดทางให้รายถัดไป ตัวเลขถัดไปที่จะนำมาวางเทียบ: จำนวนผู้ใช้ของ WORPT เอง บริษัทรายที่สองที่ได้รับอนุมัติ และการตัดสินใจของ ก.ล.ต. เมื่อใกล้ถึงเดือนมีนาคม 2571",
+ "signal": "usdt",
+ "sources": [
+  {
+   "title": "SEC launches TouristDigiPay, business operator applications start 25 September 2025",
+   "url": "https://www.sec.or.th/EN/Pages/News_Detail.aspx?NewsNo=244&NewsYear=2025&Lang=EN",
+   "publisher": "Securities and Exchange Commission, Thailand",
+   "date": "2025-09-25"
+  },
+  {
+   "title": "เปิดตัวแอปพลิเคชัน “WORPT” ปลดล็อกกำลังซื้อทั่วโลกสู่เศรษฐกิจไทย ด้วยการแปลงคริปโทฯ เป็นเงินบาท",
+   "url": "https://www.dailynews.co.th/news/6355895/",
+   "publisher": "เดลินิวส์",
+   "date": "2026-11-13"
+  },
+  {
+   "title": "WiPay โชว์ศักยภาพเบื้องหลังความสำเร็จ WORPT Application ร่วมพัฒนาเทคโนโลยีแปลง Cryptocurrency สู่การใช้จ่ายเป็นเงินบาทผ่าน Thai QR PromptPay",
+   "url": "https://www.marketingoops.com/pr-news/wipay/",
+   "publisher": "Marketing Oops!",
+   "date": "2026-11-17"
+  }
+ ],
+ "links": [
+  {
+   "href": "ramp/",
+   "en": "The ramp: crypto to baht, by visa and bank",
+   "th": "ทางออก: จากคริปโตเป็นเงินบาท ตามวีซ่าและบัญชีธนาคาร"
+  },
+  {
+   "href": "rules/",
+   "en": "Thai crypto rules, dated",
+   "th": "กฎคริปโตของไทย เรียงตามวันที่"
+  },
+  {
+   "href": "intel/",
+   "en": "Intel: cash to USDT off the exchanges, 30 November",
+   "th": "Intel: เงินสดเป็น USDT นอกศูนย์ซื้อขาย 30 พฤศจิกายน"
+  },
+  {
+   "href_en": "https://hongdam.net/buy/?c=bank-account",
+   "href_th": "https://hongdam.net/th/buy/?c=bank-account",
+   "en": "Bank account opened with you, Hongdam",
+   "th": "เปิดบัญชีธนาคารไปพร้อมกับคุณ, Hongdam"
+  },
+  {
+   "href_en": "https://chiangmaivisadesk.com/",
+   "href_th": "https://chiangmaivisadesk.com/th/",
+   "en": "Visas and bank letters, Chiang Mai Visa Desk",
+   "th": "วีซ่าและหนังสือรับรองจากธนาคาร, Chiang Mai Visa Desk"
+  }
+ ]
+}
