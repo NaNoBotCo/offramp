@@ -1,0 +1,90 @@
+{
+ "id": "2026-12-04-bitget-block-deal-no-date",
+ "date": "2026-12-04",
+ "order": 1,
+ "kind": "rule",
+ "title_en": "Thailand blocks Bitget from 5 December; its deal for a licensed Thai exchange now has no date",
+ "title_th": "ไทยปิดกั้น Bitget ตั้งแต่ 5 ธันวาคม ส่วนดีลซื้อศูนย์ซื้อขายไทยที่มีใบอนุญาตยังไม่มีวันปิด",
+ "dek_en": "The SEC repeated the block date on 3 December. On 30 November GMO Internet said the share transfer of its Thai exchange to a Bitget-backed buyer, first set for 31 October, then 30 November, is now to be determined.",
+ "dek_th": "ก.ล.ต. ย้ำวันปิดกั้นอีกครั้งเมื่อ 3 ธันวาคม ส่วนวันที่ 30 พฤศจิกายน GMO Internet แจ้งว่าการโอนหุ้นศูนย์ซื้อขายในไทยให้บริษัทที่ Bitget ถือหุ้น ซึ่งเดิมกำหนด 31 ตุลาคม แล้วเลื่อนเป็น 30 พฤศจิกายน ตอนนี้ยังไม่กำหนดวัน",
+ "body_en": [
+  "On 3 December 2026 the Thai Securities and Exchange Commission (SEC) put out a second notice on Bitget: the Ministry of Digital Economy and Society blocks access to bitget.com, its other domains and its apps from 5 December, and its notice names withdrawing or transferring assets before that date. The first notice, on 5 November, came with a criminal complaint against BG Limited, the company behind Bitget, for running a digital asset exchange in Thailand without a licence from 2022 to 2025. A complaint opens a police inquiry; a prosecutor and then a court decide the case.",
+  "On 20 October Bitget announced it would buy GMO-Z.com Cryptonomics (Thailand), an exchange and broker licensed in Thailand since July 2020, through BTGT Management (Thailand). The seller, Japan's GMO Internet, first gave 31 October as the date the shares change hands. On 30 October it moved that to 30 November, to finish \"application and approval procedures with local regulatory authorities in Thailand\". On 30 November it filed again: BTGT asked that day to leave the date undetermined, \"taking into account the progress of the procedures\", and GMO says it will announce a new date once one is set. A change of control at a licensed exchange needs the SEC's approval, the same regulator that filed the complaint.",
+  "Bitget is the sixth block date since the Royal Decree of 13 April 2025 let the ministry block unlicensed trading platforms on the SEC's word. The last three: 1 October for the Holdstation and UNO apps, 7 November for Vcex.io, 5 December for Bitget, 37 and then 28 days apart. Each block date sits 30 or 31 days after the SEC's complaint or referral. On 3 December the SEC also approved its 2027 to 2029 plan, which lists a system to detect content creators whose posts may amount to unlicensed business, and derivatives built on digital assets."
+ ],
+ "body_th": [
+  "วันที่ 3 ธันวาคม 2026 สำนักงานคณะกรรมการกำกับหลักทรัพย์และตลาดหลักทรัพย์ (ก.ล.ต.) ออกประกาศเรื่อง Bitget เป็นครั้งที่สอง ว่ากระทรวงดิจิทัลเพื่อเศรษฐกิจและสังคม (ดีอี) จะปิดกั้นการเข้าถึง bitget.com โดเมนอื่น และแอปของ Bitget ตั้งแต่วันที่ 5 ธันวาคม และระบุให้ถอนหรือโอนทรัพย์สินออกก่อนวันนั้น ประกาศแรกเมื่อ 5 พฤศจิกายน มาพร้อมการกล่าวโทษทางอาญาต่อ BG Limited บริษัทเจ้าของ Bitget ฐานประกอบธุรกิจศูนย์ซื้อขายสินทรัพย์ดิจิทัลในไทยโดยไม่ได้รับอนุญาตช่วงปี 2022 ถึง 2025 การกล่าวโทษเป็นจุดเริ่มของการสอบสวนโดยตำรวจ จากนั้นอัยการและศาลเป็นผู้ตัดสินคดี",
+  "วันที่ 20 ตุลาคม Bitget ประกาศจะซื้อ GMO-Z.com Cryptonomics (Thailand) ศูนย์ซื้อขายและนายหน้าที่ได้ใบอนุญาตในไทยตั้งแต่กรกฎาคม 2020 ผ่านบริษัท BTGT Management (Thailand) ผู้ขายคือ GMO Internet จากญี่ปุ่น ตอนแรกกำหนดวันโอนหุ้นไว้ 31 ตุลาคม พอวันที่ 30 ตุลาคม ก็เลื่อนเป็น 30 พฤศจิกายน เพื่อทำขั้นตอนยื่นขอและขออนุมัติกับหน่วยงานกำกับในไทยให้เสร็จ แล้ววันที่ 30 พฤศจิกายน GMO แจ้งอีกครั้งว่า BTGT ขอในวันนั้นให้ยังไม่กำหนดวันโอน โดยดูจากความคืบหน้าของขั้นตอนต่าง ๆ และ GMO จะแจ้งวันใหม่เมื่อได้ข้อสรุป การเปลี่ยนผู้ควบคุมศูนย์ซื้อขายที่มีใบอนุญาตต้องได้รับความเห็นชอบจาก ก.ล.ต. ซึ่งเป็นหน่วยงานเดียวกับที่กล่าวโทษ Bitget",
+  "Bitget เป็นวันปิดกั้นครั้งที่หก นับจากพระราชกำหนดที่มีผลเมื่อ 13 เมษายน 2025 ให้กระทรวงดีอีปิดกั้นแพลตฟอร์มซื้อขายที่ไม่ได้รับอนุญาตตามรายชื่อที่ ก.ล.ต. ส่งมา สามครั้งหลังสุดคือ 1 ตุลาคม แอป Holdstation และ UNO วันที่ 7 พฤศจิกายน Vcex.io และวันที่ 5 ธันวาคม Bitget ห่างกัน 37 วัน แล้ว 28 วัน วันปิดกั้นแต่ละครั้งมาหลังการกล่าวโทษหรือการส่งเรื่องของ ก.ล.ต. 30 หรือ 31 วัน วันที่ 3 ธันวาคม ก.ล.ต. ยังอนุมัติแผนยุทธศาสตร์ปี 2027 ถึง 2029 ซึ่งมีระบบตรวจจับคอนเทนต์ครีเอเตอร์ที่โพสต์แล้วอาจเข้าข่ายประกอบธุรกิจโดยไม่ได้รับอนุญาต และตลาดอนุพันธ์ที่อ้างอิงสินทรัพย์ดิจิทัล"
+ ],
+ "shape": "steps",
+ "speed": "weeks",
+ "read_en": "Two clocks, running at different speeds. The block clock moves step by step in weeks: complaint, then 30 or 31 days, then the block, three times since October. The licence clock for Bitget's own Thai door has slipped twice and now shows no date: 31 October, 30 November, to be determined, and the request for the open date came from the buyer, BTGT. The guess is months, not weeks, for any approval: the regulator that decides on the change of control has an open criminal complaint against Bitget's operating company, and the complaint itself moves at the speed of a police inquiry and a prosecutor. In the meantime the blocks narrow the road for holders in Thailand to the licensed exchanges, and the next names most likely come from the SEC's Investor Alert list, where MEXC and Pionex sit without a block date. The new plan's detector for content creators points the same way, at the Thai-language promotion each complaint has cited.",
+ "read_th": "นาฬิกาสองเรือน เดินคนละจังหวะ นาฬิกาการปิดกั้นเดินทีละขั้นในหน่วยสัปดาห์ คือกล่าวโทษ แล้วอีก 30 หรือ 31 วันจึงปิดกั้น เกิดขึ้นสามครั้งแล้วตั้งแต่ตุลาคม ส่วนนาฬิกาใบอนุญาตที่จะเป็นประตูเข้าไทยของ Bitget เลื่อนมาสองครั้งและตอนนี้ไม่มีวันเลย จาก 31 ตุลาคม เป็น 30 พฤศจิกายน แล้วเป็นยังไม่กำหนด โดยคำขอให้เปิดวันไว้มาจากผู้ซื้อ คือ BTGT เอง จึงคาดว่าการอนุมัติ ถ้ามี จะใช้เวลาเป็นเดือน ไม่ใช่สัปดาห์ เพราะหน่วยงานที่ตัดสินเรื่องการเปลี่ยนผู้ควบคุมมีคดีอาญาที่กล่าวโทษบริษัทผู้ให้บริการ Bitget ค้างอยู่ และคดีนั้นเดินตามจังหวะการสอบสวนของตำรวจและอัยการ ระหว่างนี้การปิดกั้นยังบีบเส้นทางของผู้ถือเหรียญในไทยให้แคบลงเหลือแต่ศูนย์ซื้อขายที่มีใบอนุญาต และชื่อต่อไปน่าจะมาจากรายชื่อ Investor Alert ของ ก.ล.ต. ซึ่ง MEXC และ Pionex ยังไม่มีวันปิดกั้น ระบบตรวจจับคอนเทนต์ครีเอเตอร์ในแผนใหม่ก็ชี้ไปทางเดียวกัน คือการโปรโมตเป็นภาษาไทยที่ถูกอ้างถึงในการกล่าวโทษทุกครั้ง",
+ "signal": "rules",
+ "lead_until": "2026-12-11",
+ "strip_en": "Bitget is blocked in Thailand from 5 December. The licensed exchanges and the blocked list are on the rules page.",
+ "strip_th": "ไทยปิดกั้น Bitget ตั้งแต่ 5 ธันวาคม รายชื่อศูนย์ซื้อขายที่มีใบอนุญาตและแพลตฟอร์มที่ถูกปิดกั้นอยู่ในหน้ากฎ",
+ "sources": [
+  {
+   "title": "SEC reminds investors to take action regarding their assets on the Bitget platform before access blocking on 5 December 2026",
+   "url": "https://www.sec.or.th/EN/Pages/News_Detail.aspx?NewsNo=270&NewsYear=2026&Lang=EN",
+   "publisher": "SEC Thailand",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "SEC files criminal complaint against BG Limited and one alleged supporter for operating an unlicensed digital asset exchange business, and notifies access blocking effective 5 December 2026",
+   "url": "https://www.sec.or.th/EN/Pages/News_Detail.aspx?NewsNo=241&NewsYear=2026&Lang=EN",
+   "publisher": "SEC Thailand",
+   "date": "2026-11-05"
+  },
+  {
+   "title": "(Change in Disclosed Matter) Notice Concerning Transfer of Shares in a Consolidated Subsidiary (Digital Asset Business in Thailand)",
+   "url": "https://internet.gmo/en/ir/pdf/irlibrary/gmointernet_e_disclose_20261130.pdf",
+   "publisher": "GMO Internet",
+   "date": "2026-11-30"
+  },
+  {
+   "title": "(Change in Disclosed Matter) Notice Concerning Transfer of Shares in a Consolidated Subsidiary (Digital Asset Business in Thailand)",
+   "url": "https://internet.gmo/en/ir/pdf/irlibrary/gmointernet_e_disclose_20261030.pdf",
+   "publisher": "GMO Internet",
+   "date": "2026-10-30"
+  },
+  {
+   "title": "SEC unveils 2027–2029 Strategic Plan with 27 key projects under the \"G-R-O-W-TH\" concept to drive sustainable growth of the Thai capital market",
+   "url": "https://www.sec.or.th/EN/Pages/News_Detail.aspx?NewsNo=269&NewsYear=2026&Lang=EN",
+   "publisher": "SEC Thailand",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Thai SEC Files Complaint Against Bitget as Its Licence Deal Hangs in the Balance",
+   "url": "https://www.blockhead.co/2026/11/07/thai-sec-files-criminal-complaint-against-bitget-ahead-of/",
+   "publisher": "Blockhead",
+   "date": "2026-11-07"
+  }
+ ],
+ "links": [
+  {
+   "href": "rules/",
+   "en": "Licensed exchanges and blocked platforms",
+   "th": "ศูนย์ซื้อขายที่มีใบอนุญาตและแพลตฟอร์มที่ถูกปิดกั้น",
+   "lead": true
+  },
+  {
+   "href": "ramp/",
+   "en": "Routes to baht",
+   "th": "เส้นทางสู่เงินบาท"
+  },
+  {
+   "href": "frozen/",
+   "en": "Frozen",
+   "th": "ถอนไม่ได้"
+  },
+  {
+   "href_en": "https://hongdam.net/buy/?c=bank-account",
+   "href_th": "https://hongdam.net/th/buy/?c=bank-account",
+   "en": "Bank account opened with you, Hongdam",
+   "th": "เปิดบัญชีธนาคารไปด้วยกัน, Hongdam"
+  }
+ ]
+}
