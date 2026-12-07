@@ -1,0 +1,120 @@
+{
+ "id": "2026-12-07-weakness-in-curve-math-bitcoin-31-percent",
+ "date": "2026-12-07",
+ "order": 1,
+ "kind": "long",
+ "title_en": "AI labs found a weakness in the math under online locks; bitcoin on Bitkub fell 31% in three days",
+ "title_th": "แล็บ AI พบจุดอ่อนในคณิตศาสตร์ใต้กุญแจออนไลน์ บิตคอยน์บน Bitkub ร่วง 31% ในสามวัน",
+ "dek_en": "On 2 December the NSA told US national security systems to move to post-quantum locks at once. On 5 December Anthropic and OpenAI said their models had found weaknesses in the mathematics. Neither named an algorithm.",
+ "dek_th": "วันที่ 2 ธันวาคม NSA สั่งให้ระบบความมั่นคงของสหรัฐฯ ย้ายไปใช้กุญแจหลังควอนตัมทันที วันที่ 5 ธันวาคม Anthropic และ OpenAI บอกว่าโมเดลของตนพบจุดอ่อนในคณิตศาสตร์ ไม่มีใครบอกชื่ออัลกอริทึม",
+ "body_en": [
+  "On 2 December 2026 the US National Security Agency published an advisory, Immediate Actions to Push Toward Post-Quantum, after US frontier AI companies privately disclosed discoveries to the government. Its first step lists what to replace, including \"elliptic curves other than P-384 or P-521\". An elliptic curve is the math behind the short keys that sign bitcoin and ethereum transactions and much of the web's traffic. A joint statement from the NSA, CISA and the White House cyber office the same day said the advances are not \"an immediate and widespread threat\". On 5 December Anthropic and OpenAI said in one statement that their researchers had separately found weaknesses in the mathematics under internet cryptography while testing unreleased models; that NIST's post-quantum standards are not affected; and that both are moving their own systems to post-quantum locks in the first half of 2027.",
+  "Nobody has named the broken part in public. Filippo Valsorda, a cryptographer, read the NSA's list as saying 256-bit curves, P-256 and Curve25519 among them, are likely broken or much weaker than thought; the NSA has not confirmed that reading. Rob Joyce, once the NSA's cybersecurity director, wrote that elliptic curve cryptography \"is still solid\". On 3 December Google said Chrome stops trusting certificate authorities with ECDSA P-256 keys as of 15 March 2027. The same day Let's Encrypt, a free certificate authority, asked its users to default to 384-bit keys and set early February 2027 for certificates signed with ML-DSA, a post-quantum scheme.",
+  "Bitcoin signs on secp256k1, a different 256-bit curve. On 3 December the Bitcoin Security Consortium, an industry group, said no public result shows a practical attack on secp256k1 and nothing in the statements touches SHA-256, the hash bitcoin mines with. The same day nine Bitcoin Core developers, writing as individuals, set the end of January 2027 for draft proposals: a post-quantum signature scheme, a way to use it in bitcoin's scripts, and at least one new output type. Whale Alert counted at least 2,900 BTC from 58 addresses idle about 17 years moving in the 24 hours to 4 December; Chainalysis called it the largest move of pre-2011 bitcoin in at least two years, into addresses that hide their key behind a hash.",
+  "On Bitkub, bitcoin closed at 2,029,121 baht on 2 December. On 5 December it touched 1,405,450 baht, 31% lower and 35% of its record of 4,045,999 baht on 6 October 2025. On 7 December it traded near 1.62 million. In Thailand, the National Cyber Security Agency said on 4 December it is drafting a national plan for the move to post-quantum locks and wants each government agency to have its own plan in 2027; it names no algorithm. Coins on Bitkub or Binance TH sit under the exchanges' own bitcoin keys, on secp256k1."
+ ],
+ "body_th": [
+  "วันที่ 2 ธันวาคม 2569 สำนักงานความมั่นคงแห่งชาติสหรัฐฯ (NSA) ออกคำแนะนำชื่อ Immediate Actions to Push Toward Post-Quantum หลังบริษัท AI ชั้นนำของสหรัฐฯ แจ้งสิ่งที่ค้นพบให้รัฐบาลรู้แบบไม่เปิดเผย ขั้นแรกของคำแนะนำคือรายการสิ่งที่ต้องเปลี่ยน ซึ่งรวมถึง \"elliptic curves other than P-384 or P-521\" เส้นโค้งวงรี (elliptic curve) คือคณิตศาสตร์ที่อยู่เบื้องหลังกุญแจสั้นๆ ที่ใช้เซ็นธุรกรรมบิตคอยน์และอีเธอเรียม และทราฟฟิกเว็บจำนวนมาก วันเดียวกัน NSA, CISA และสำนักงานไซเบอร์ของทำเนียบขาวออกแถลงการณ์ร่วมว่าความก้าวหน้านี้ \"ยังไม่ใช่ภัยที่เกิดขึ้นทันทีและเป็นวงกว้าง\" วันที่ 5 ธันวาคม Anthropic และ OpenAI ออกแถลงการณ์ร่วมกันว่า นักวิจัยของทั้งสองบริษัทต่างคนต่างพบจุดอ่อนในคณิตศาสตร์ที่รองรับการเข้ารหัสบนอินเทอร์เน็ต ระหว่างทดสอบโมเดลที่ยังไม่เปิดตัว มาตรฐานหลังควอนตัมของ NIST ไม่ได้รับผลกระทบ และทั้งสองบริษัทจะย้ายระบบของตัวเองไปใช้กุญแจหลังควอนตัมภายในครึ่งแรกของปี 2570",
+  "ยังไม่มีใครบอกต่อสาธารณะว่าส่วนไหนพัง Filippo Valsorda นักวิทยาการเข้ารหัส อ่านรายการของ NSA ว่าเส้นโค้งขนาด 256 บิต เช่น P-256 และ Curve25519 น่าจะถูกเจาะแล้วหรืออ่อนกว่าที่คิดไว้มาก NSA ยังไม่ได้ยืนยันการอ่านแบบนี้ ส่วน Rob Joyce อดีตผู้อำนวยการฝ่ายความมั่นคงไซเบอร์ของ NSA เขียนว่าการเข้ารหัสแบบเส้นโค้งวงรี \"ยังแข็งแรงดี\" วันที่ 3 ธันวาคม Google ประกาศว่า Chrome จะเลิกเชื่อถือผู้ออกใบรับรองที่ใช้กุญแจ ECDSA P-256 ตั้งแต่ 15 มีนาคม 2570 วันเดียวกัน Let's Encrypt ผู้ออกใบรับรองฟรี ขอให้ผู้ใช้ตั้งค่าเริ่มต้นเป็นกุญแจ 384 บิต และกำหนดต้นเดือนกุมภาพันธ์ 2570 สำหรับใบรับรองที่เซ็นด้วย ML-DSA ซึ่งเป็นลายเซ็นหลังควอนตัม",
+  "บิตคอยน์เซ็นด้วย secp256k1 ซึ่งเป็นเส้นโค้ง 256 บิตอีกเส้นหนึ่ง วันที่ 3 ธันวาคม Bitcoin Security Consortium กลุ่มของบริษัทในวงการ บอกว่ายังไม่มีผลงานที่เปิดเผยชิ้นไหนแสดงวิธีโจมตี secp256k1 ได้จริง และแถลงการณ์ทั้งหมดไม่ได้แตะ SHA-256 ซึ่งเป็นแฮชที่บิตคอยน์ใช้ขุด วันเดียวกัน นักพัฒนา Bitcoin Core เก้าคน ในนามส่วนตัว ตั้งเป้าร่างข้อเสนอให้เสร็จภายในสิ้นมกราคม 2570 ได้แก่ ระบบลายเซ็นหลังควอนตัม วิธีใช้ในสคริปต์ของบิตคอยน์ และที่อยู่แบบใหม่อย่างน้อยหนึ่งแบบ Whale Alert นับได้ว่ามีอย่างน้อย 2,900 BTC จาก 58 ที่อยู่ที่ไม่เคยขยับมาราว 17 ปี ถูกโอนออกในช่วง 24 ชั่วโมงก่อนวันที่ 4 ธันวาคม Chainalysis บอกว่าเป็นการย้ายบิตคอยน์ยุคก่อนปี 2011 ครั้งใหญ่ที่สุดในรอบอย่างน้อยสองปี โดยย้ายไปที่อยู่ที่ซ่อนกุญแจไว้หลังแฮช",
+  "บน Bitkub บิตคอยน์ปิดที่ 2,029,121 บาทเมื่อวันที่ 2 ธันวาคม วันที่ 5 ธันวาคมลงไปแตะ 1,405,450 บาท ต่ำกว่าเดิม 31% และเหลือ 35% ของราคาสูงสุด 4,045,999 บาทเมื่อ 6 ตุลาคม 2568 วันที่ 7 ธันวาคมซื้อขายอยู่ราว 1.62 ล้านบาท ฝั่งไทย สำนักงานคณะกรรมการการรักษาความมั่นคงปลอดภัยไซเบอร์แห่งชาติ (สกมช.) บอกเมื่อวันที่ 4 ธันวาคมว่ากำลังร่างแผนระดับประเทศสำหรับย้ายไปใช้กุญแจหลังควอนตัม และอยากให้หน่วยงานรัฐทุกแห่งมีแผนของตัวเองในปี 2570 แผนนี้ยังไม่ระบุชื่ออัลกอริทึม เหรียญที่ฝากไว้บน Bitkub หรือ Binance TH อยู่ใต้กุญแจบิตคอยน์ของศูนย์ซื้อขายเอง ซึ่งใช้ secp256k1"
+ ],
+ "quote_en": "We are not aware of any concrete attacks, and have no non-public information.",
+ "quote_th": "เราไม่ทราบถึงการโจมตีที่เป็นรูปธรรมใดๆ และไม่มีข้อมูลที่ไม่เปิดเผยต่อสาธารณะ",
+ "quote_by_en": "Nine Bitcoin Core developers, 3 December 2026",
+ "quote_by_th": "นักพัฒนา Bitcoin Core เก้าคน 3 ธันวาคม 2569",
+ "shape": "step-down",
+ "speed": "days",
+ "signal": "btc",
+ "lead_until": "2026-12-28",
+ "read_en": "A step down, in days. For years the threat to these curves was counted in qubits, a slow climb in hardware (the 13 November note had a bitcoin key at 20,000 to 30,000 qubits on paper, with IBM's best chip at 120). This week the turn came from classical math found by AI models, and the response ran in days: an NSA advisory, a browser date, a bitcoin developers' date. The guess: the dates set by others now pace the move: Bitcoin's drafts by the end of January 2027, Let's Encrypt in early February, Chrome on 15 March, the two labs by mid-2027. Bitcoin's price follows what is said about the finding more than those dates. It rests on one gap: no algorithm has been named in public. A paper naming P-256 alone would leave secp256k1 outside it; one naming 256-bit curves in general would reach it. A bitcoin change needs its users to adopt it; Taproot, the last change of this size, went from its draft in January 2020 to switched on in November 2021.",
+ "read_th": "ลงเป็นขั้น ในหลักวัน หลายปีที่ผ่านมา ภัยต่อเส้นโค้งพวกนี้ถูกนับเป็นจำนวนคิวบิต ซึ่งค่อยๆ ไต่ขึ้นตามฮาร์ดแวร์ (บันทึกวันที่ 13 พฤศจิกายนให้ตัวเลขบนกระดาษว่ากุญแจบิตคอยน์หนึ่งดอกต้องใช้ 20,000 ถึง 30,000 คิวบิต ขณะที่ชิปดีที่สุดของ IBM มี 120) สัปดาห์นี้จุดเปลี่ยนมาจากคณิตศาสตร์แบบคลาสสิกที่โมเดล AI ค้นพบ และการตอบสนองเกิดขึ้นในไม่กี่วัน: คำแนะนำของ NSA วันที่ของเบราว์เซอร์ และวันที่ของนักพัฒนาบิตคอยน์ การคาดเดา: วันที่ที่คนอื่นตั้งไว้จะเป็นตัวกำหนดจังหวะการย้าย ร่างข้อเสนอของบิตคอยน์ภายในสิ้นมกราคม 2570 Let's Encrypt ต้นกุมภาพันธ์ Chrome 15 มีนาคม และสองแล็บภายในกลางปี 2570 ส่วนราคาบิตคอยน์จะขยับตามข่าวว่าพบอะไรมากกว่าตามวันที่เหล่านี้ การคาดเดานี้วางอยู่บนช่องว่างข้อเดียว คือยังไม่มีใครบอกชื่ออัลกอริทึมต่อสาธารณะ ถ้างานวิจัยระบุแค่ P-256 secp256k1 ก็อยู่นอกวง ถ้าระบุเส้นโค้ง 256 บิตทั้งหมด ก็จะรวม secp256k1 ด้วย การเปลี่ยนบิตคอยน์ต้องให้ผู้ใช้ยอมรับ Taproot ซึ่งเป็นการเปลี่ยนขนาดนี้ครั้งล่าสุด ใช้เวลาจากร่างแรกในมกราคม 2020 จนเปิดใช้จริงในพฤศจิกายน 2021",
+ "strip_en": "AI labs found a weakness in the math under online locks; bitcoin on Bitkub fell 31% in three days",
+ "strip_th": "แล็บ AI พบจุดอ่อนในคณิตศาสตร์ใต้กุญแจออนไลน์ บิตคอยน์บน Bitkub ร่วง 31% ในสามวัน",
+ "sources": [
+  {
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "publisher": "Anthropic",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs",
+   "url": "https://www.csoonline.com/article/4256210/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs.html",
+   "publisher": "CSO Online",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "What to Make of the NSA Advisory",
+   "url": "https://words.filippo.io/nsa-advisory/",
+   "publisher": "Filippo Valsorda",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Keeping HTTPS Connections Safe in Chrome",
+   "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+   "publisher": "Google Chrome Security Team",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Cryptographic Algorithm Plans and Recommendations",
+   "url": "https://letsencrypt.org/2026/12/03/crypto-algorithms.html",
+   "publisher": "Let's Encrypt",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Bitcoin Security Consortium Says No Public Attack Threatens Bitcoin's Curve",
+   "url": "https://bitcoinmagazine.com/news/bitcoin-security-consortium-valsorda",
+   "publisher": "Bitcoin Magazine",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Nine Bitcoin Core Devs Pledge Post-Quantum Proposals by End of January 2027",
+   "url": "https://finance.yahoo.com/markets/crypto/articles/nine-bitcoin-core-devs-pledge-081354284.html",
+   "publisher": "Cryptonews, via Yahoo Finance",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "วิกฤตการเข้ารหัสบิทคอยน์ วาฬยุคซาโตชิแห่โยกเหรียญหนีภัย AI ลามทุบตลาดดิ่งหนัก",
+   "url": "https://mgronline.com/stockmarket/detail/9690000115385",
+   "publisher": "ผู้จัดการออนไลน์",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "สกมช.เร่งแผนรับมือภัยควอนตัม เดินหน้าเปลี่ยนระบบเข้ารหัส PQC ปี 2570",
+   "url": "https://www.thansettakij.com/technology/675271",
+   "publisher": "ฐานเศรษฐกิจ",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Bitkub BTC_THB daily prices (tradingview/history, resolution 1D)",
+   "url": "https://api.bitkub.com/tradingview/history?symbol=BTC_THB&resolution=1D&from=1796083200&to=1796688000",
+   "publisher": "Bitkub",
+   "date": "2026-12-07"
+  }
+ ],
+ "links": [
+  {
+   "href": "how/",
+   "en": "How keys and hashes work",
+   "th": "กุญแจและแฮชทำงานอย่างไร",
+   "lead": true
+  },
+  {
+   "href": "intel/",
+   "en": "Intel, with the 13 and 27 November notes on qubits and visible keys",
+   "th": "บันทึกข่าวกรอง รวมบันทึก 13 และ 27 พฤศจิกายน เรื่องคิวบิตและกุญแจที่โชว์บนเชน",
+   "lead": false
+  },
+  {
+   "href": "markets/",
+   "en": "Markets, bitcoin in baht",
+   "th": "ตลาด ราคาบิตคอยน์เป็นบาท"
+  },
+  {
+   "href": "https://nanobotco.github.io/factoring/",
+   "en": "Factoring, plainly",
+   "th": "Factoring, plainly"
+  }
+ ]
+}

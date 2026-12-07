@@ -2232,6 +2232,36 @@
     }
    ],
    "confidence": "confirmed"
+  },
+  {
+   "date": "2026-12-02",
+   "era": "now",
+   "title": "NSA: move to post-quantum locks now, after AI labs' findings",
+   "title_th": "NSA: ย้ายไปกุญแจหลังควอนตัมทันที หลังแล็บ AI แจ้งสิ่งที่ค้นพบ",
+   "what": "The NSA tells US national security systems to move to post-quantum cryptography at once and lists elliptic curves other than P-384 or P-521 for replacement, after frontier AI companies privately disclose findings. On 5 December Anthropic and OpenAI say their models found weaknesses in the mathematics under internet cryptography, naming no algorithm. Chrome sets 15 March 2027 to stop trusting P-256 certificate authorities; nine Bitcoin Core developers set the end of January 2027 for post-quantum drafts. Bitcoin on Bitkub falls from 2,029,121 baht on 2 December to 1,405,450 on 5 December.",
+   "what_th": "NSA สั่งให้ระบบความมั่นคงของสหรัฐฯ ย้ายไปใช้การเข้ารหัสหลังควอนตัมทันที และระบุให้เปลี่ยนเส้นโค้งวงรีทุกแบบนอกจาก P-384 และ P-521 หลังบริษัท AI ชั้นนำแจ้งสิ่งที่ค้นพบแบบไม่เปิดเผย วันที่ 5 ธันวาคม Anthropic และ OpenAI บอกว่าโมเดลของตนพบจุดอ่อนในคณิตศาสตร์ใต้การเข้ารหัสบนอินเทอร์เน็ต โดยไม่ระบุชื่ออัลกอริทึม Chrome กำหนด 15 มีนาคม 2570 เลิกเชื่อถือผู้ออกใบรับรองที่ใช้ P-256 นักพัฒนา Bitcoin Core เก้าคนตั้งเป้าร่างข้อเสนอหลังควอนตัมภายในสิ้นมกราคม 2570 บิตคอยน์บน Bitkub ลงจาก 2,029,121 บาทเมื่อ 2 ธันวาคม เหลือ 1,405,450 บาทเมื่อ 5 ธันวาคม",
+   "thailand": false,
+   "sources": [
+    {
+     "title": "NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs",
+     "url": "https://www.csoonline.com/article/4256210/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs.html",
+     "publisher": "CSO Online",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+     "publisher": "Anthropic",
+     "date": "2026-12-05"
+    },
+    {
+     "title": "Keeping HTTPS Connections Safe in Chrome",
+     "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+     "publisher": "Google Chrome Security Team",
+     "date": "2026-12-03"
+    }
+   ],
+   "confidence": "confirmed"
   }
  ],
  "prices": [
