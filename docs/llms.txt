@@ -3,14 +3,14 @@
 > Crypto in Thailand: the routes out to baht, the Thai rules, the cards, the scams, and the market in baht, with the numbers computed.
 > คริปโตในประเทศไทย: เส้นทางแลกเป็นเงินบาท กฎของไทย บัตร กลโกง และตลาดในสกุลบาท พร้อมตัวเลขที่คำนวณจากข้อมูล
 
-https://offrampt.net/ (English) · https://offrampt.net/th/ (Thai)  ·  built 2026-12-04  ·  CC BY 4.0, cite offrampt.net
+https://offrampt.net/ (English) · https://offrampt.net/th/ (Thai)  ·  built 2026-12-07  ·  CC BY 4.0, cite offrampt.net
 
 ## Computed findings
-- USDT sold on Bitkub vs Thai banks' average buying rate for a dollar transfer: median +0.52% over 2924 days (2018-11-12 to 2026-12-04); above the bank rate on 80.9% of days
-- Bitcoin on Bitkub vs Binance x Bank of Thailand mid: median -0.03%; within 1% on 54.6% of 3123 days; hottest year 2021 (median +1.15%)
-- USDT = 41.7% of Bitkub's own-book baht volume (24h to 2026-12-04)
-- Stablecoins in circulation: $280.7B; USDT on Tron 52.8%
-- Bitcoin in baht: ฿1,805,555 on 2026-12-04; high ฿4,045,999 on 2025-10-06
+- USDT sold on Bitkub vs Thai banks' average buying rate for a dollar transfer: median +0.52% over 2927 days (2018-11-12 to 2026-12-07); above the bank rate on 80.9% of days
+- Bitcoin on Bitkub vs Binance x Bank of Thailand mid: median -0.02%; within 1% on 54.5% of 3126 days; hottest year 2021 (median +1.15%)
+- USDT = 37.3% of Bitkub's own-book baht volume (24h to 2026-12-07)
+- Stablecoins in circulation: $279.6B; USDT on Tron 53.0%
+- Bitcoin in baht: ฿1,618,000 on 2026-12-07; high ฿4,045,999 on 2025-10-06
 
 ## Pages
 - https://offrampt.net/tools/ · https://offrampt.net/th/tools/ — Tools / เครื่องมือ: Calculator, checker
@@ -26,6 +26,7 @@ https://offrampt.net/ (English) · https://offrampt.net/th/ (Thai)  ·  built 20
 - https://offrampt.net/paper/ · https://offrampt.net/th/paper/ — Paper Baht / บาทกระดาษ: practice trading with ฿1,000,000 of paper money at live prices; eleven coins with gold among them, baht, US dollar notes, USDT and USDC; built by Hongdam Studio, https://hongdam.net/
 - https://offrampt.net/frozen/ · https://offrampt.net/th/frozen/ — Frozen / ถอนไม่ได้: Binance's $6.3 billion loss of 29 October 2026 and its paused withdrawals, each exchange's state with sources, eight worse cases with precedents, a counter of months covered if an exchange freezes; paid help from Hongdam, https://hongdam.net/studio/crypto-safety/
 - https://offrampt.net/intel/ · https://offrampt.net/th/intel/ — Intel / ข่าวกรอง: dated notes and computed trends; Atom feeds https://offrampt.net/intel/feed.xml and https://offrampt.net/th/intel/feed.xml; all notes as JSON https://offrampt.net/intel/notes.json
+  - 2026-12-07 https://offrampt.net/intel/weakness-in-curve-math-bitcoin-31-percent/ — AI labs found a weakness in the math under online locks; bitcoin on Bitkub fell 31% in three days
   - 2026-12-04 https://offrampt.net/intel/bitget-block-deal-no-date/ — Thailand blocks Bitget from 5 December; its deal for a licensed Thai exchange now has no date
   - 2026-12-02 https://offrampt.net/intel/worpt-crypto-to-baht-promptpay/ — Crypto to baht at a PromptPay QR, no Thai bank account: the SEC sandbox's first app, a year late
   - 2026-11-30 https://offrampt.net/intel/usdt-brokers-chiang-mai-pattaya/ — Scam cash to USDT off the exchanges: 92 million baht in Chiang Mai, 200 million a month in Pattaya
@@ -45,7 +46,6 @@ https://offrampt.net/ (English) · https://offrampt.net/th/ (Thai)  ·  built 20
   - 2026-10-30 https://offrampt.net/intel/bank-account-visa/ — A Thai bank account depends on your visa, and one flag stops them all
   - 2026-10-30 https://offrampt.net/intel/stablecoins-stopped-growing/ — Dollar stablecoins stopped growing this year
   - 2026-10-30 https://offrampt.net/intel/thai-rules-pace/ — Thai crypto rules: a new step about every four weeks
-  - 2026-10-30 https://offrampt.net/intel/scam-losses-per-day/ — Scam losses in Thailand: from 117 million baht a day to about 50 million
 
 ## Data
 - https://offrampt.net/data/facts.json
