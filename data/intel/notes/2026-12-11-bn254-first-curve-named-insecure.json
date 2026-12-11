@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-11-bn254-first-curve-named-insecure",
+ "date": "2026-12-11",
+ "order": 1,
+ "kind": "long",
+ "title_en": "BN254 is the first curve called insecure in public; bitcoin's curve has not been named",
+ "title_th": "BN254 เป็นเส้นโค้งแรกที่ถูกประกาศว่าไม่ปลอดภัย ส่วนเส้นโค้งของบิตคอยน์ยังไม่มีใครเอ่ยชื่อ",
+ "dek_en": "On 6 December the Ethereum Foundation said BN254 should be treated as insecure, against ordinary computers too. On 7 December the New York Times placed the AI labs' finding in elliptic curves, in a weaker version.",
+ "dek_th": "วันที่ 6 ธันวาคม Ethereum Foundation บอกว่าควรถือว่าเส้นโค้ง BN254 ไม่ปลอดภัยแล้ว แม้จะเจอแค่คอมพิวเตอร์ธรรมดา วันที่ 7 ธันวาคม New York Times รายงานว่าสิ่งที่แล็บ AI ค้นพบอยู่ในเส้นโค้งวงรี และเป็นแบบที่อ่อนกว่า",
+ "body_en": [
+  "On 6 December 2026 Justin Drake and Antonio Sanso of the Ethereum Foundation wrote that BN254 \"should now be treated as insecure, including against classical, non-quantum attackers\". BN254 is an elliptic curve used for SNARKs, short proofs that a calculation is right without showing its data. The post names Tornado Cash, RAILGUN and Privacy Pools as resting on it, and asks rollups and bridges using BN254 proofs, on any chain, to re-examine their defences. It says Ethereum itself is not at risk and that ETH and tokens in ordinary wallets are not affected. It names no cause, does not mention the AI labs, and reports no attack or theft.",
+  "On 7 December the New York Times, citing people familiar with the matter, reported that the weakness Anthropic and OpenAI described on 5 December is in elliptic curve cryptography: Anthropic found it in October with an unreleased model, OpenAI largely repeated it in November. One source said it affects only a weaker version of the standard; some said it needs no quantum computer. The Times could not say how severe it is, The Block reports. Neither company has confirmed that elliptic curves are involved. A US official said the NSA asked both labs not to share the details and cannot force them to, Crypto Briefing reports. Bitcoin and ethereum sign with secp256k1, a different curve from BN254; none of these reports or statements names it.",
+  "On Bitkub, bitcoin closed at 2,029,121 baht on 2 December and touched 1,405,450 on 5 December. It rose 23% from that low to 1,731,379 on 9 December, closed at 1,619,474 on 10 December, and traded near 1.6 million at 7:00 on 11 December, about 21% under the 2 December close. Bitkub traded 724 BTC on 5 December and 179 BTC on 9 December."
+ ],
+ "body_th": [
+  "วันที่ 6 ธันวาคม 2026 Justin Drake และ Antonio Sanso จาก Ethereum Foundation เขียนว่าตอนนี้ควรถือว่า BN254 ไม่ปลอดภัยแล้ว แม้ผู้โจมตีจะใช้แค่คอมพิวเตอร์ธรรมดา ไม่ใช่คอมพิวเตอร์ควอนตัม BN254 เป็นเส้นโค้งวงรีที่ใช้ทำ SNARK คือหลักฐานสั้นๆ ที่ยืนยันว่าการคำนวณถูกต้องโดยไม่ต้องเปิดข้อมูลข้างใน บทความระบุว่า Tornado Cash, RAILGUN และ Privacy Pools พึ่งเส้นโค้งนี้ และขอให้ rollup กับ bridge ที่ใช้หลักฐาน BN254 บนเชนไหนก็ตามทบทวนระบบป้องกันของตัวเอง บทความบอกว่าตัว Ethereum เองไม่มีความเสี่ยง และ ETH กับโทเคนในกระเป๋าเงินทั่วไปไม่ได้รับผลกระทบ บทความไม่ได้บอกสาเหตุ ไม่ได้พูดถึงแล็บ AI และไม่มีรายงานการโจมตีหรือการขโมย",
+  "วันที่ 7 ธันวาคม New York Times อ้างคนที่รู้เรื่อง รายงานว่าจุดอ่อนที่ Anthropic และ OpenAI พูดถึงเมื่อ 5 ธันวาคม อยู่ในการเข้ารหัสแบบเส้นโค้งวงรี Anthropic เจอก่อนในเดือนตุลาคมด้วยโมเดลที่ยังไม่เปิดตัว แล้ว OpenAI ทำซ้ำได้เกือบทั้งหมดในเดือนพฤศจิกายน แหล่งข่าวหนึ่งบอกว่ากระทบเฉพาะเส้นโค้งแบบที่อ่อนกว่ามาตรฐาน บางคนบอกว่าไม่ต้องใช้คอมพิวเตอร์ควอนตัม The Block รายงานว่า Times ยังบอกไม่ได้ว่ารุนแรงแค่ไหน ทั้งสองบริษัทยังไม่ยืนยันว่าเป็นเรื่องเส้นโค้งวงรี Crypto Briefing รายงานว่าเจ้าหน้าที่สหรัฐฯ คนหนึ่งบอกว่า NSA ขอให้ทั้งสองแล็บเก็บรายละเอียดเป็นความลับ แต่ไม่มีอำนาจบังคับ บิตคอยน์และอีเธอเรียมเซ็นธุรกรรมด้วย secp256k1 ซึ่งเป็นคนละเส้นโค้งกับ BN254 และยังไม่มีรายงานหรือแถลงการณ์ไหนเอ่ยชื่อ secp256k1",
+  "บน Bitkub บิตคอยน์ปิดที่ 2,029,121 บาทเมื่อ 2 ธันวาคม และลงไปแตะ 1,405,450 บาทเมื่อ 5 ธันวาคม จากนั้นขึ้นจากจุดต่ำนั้น 23% ไปถึง 1,731,379 บาทเมื่อ 9 ธันวาคม ปิดที่ 1,619,474 บาทเมื่อ 10 ธันวาคม และซื้อขายแถว 1.6 ล้านบาทตอน 7 โมงเช้าวันที่ 11 ธันวาคม ต่ำกว่าราคาปิดวันที่ 2 ธันวาคมราว 21% ปริมาณซื้อขายบน Bitkub อยู่ที่ 724 BTC เมื่อ 5 ธันวาคม และ 179 BTC เมื่อ 9 ธันวาคม"
+ ],
+ "shape": "steps",
+ "speed": "days",
+ "read_en": "Step by step, in days. Four steps in six days, each naming more: on 2 December the NSA's list of curves to replace; on 5 December the labs' \"weaknesses in the mathematics\"; on 6 December one curve, BN254, called insecure; on 7 December press reports placing the finding in elliptic curves, in a weaker version. Bitcoin's price fell with the first two steps; by 11 December it had taken back about a third of that fall. The guess: the next step names a family of curves or a key size, within weeks; on Bitkub, bitcoin trades between its 5 December low and its 2 December close until then; a paper reaching secp256k1 takes it under the 5 December low, one leaving 256-bit curves outside takes it over the 2 December close. It rests on the pace of the steps so far, on the press reports' \"weaker version\", and on the price's moves this month following what was said, not the dates set for the move to new locks. BN254 may have no tie to the labs' finding; the Ethereum Foundation's post does not make one.",
+ "read_th": "ขยับทีละขั้น ในหน่วยวัน หกวันมีสี่ขั้น แต่ละขั้นบอกได้ชัดขึ้น วันที่ 2 ธันวาคม NSA ออกรายชื่อเส้นโค้งที่ต้องเปลี่ยน วันที่ 5 ธันวาคม แล็บ AI บอกว่าเจอจุดอ่อนในคณิตศาสตร์ วันที่ 6 ธันวาคม มีเส้นโค้งหนึ่งคือ BN254 ถูกประกาศว่าไม่ปลอดภัย และวันที่ 7 ธันวาคม สื่อรายงานว่าสิ่งที่ค้นพบอยู่ในเส้นโค้งวงรีแบบที่อ่อนกว่า ราคาบิตคอยน์ร่วงตามสองขั้นแรก และพอถึง 11 ธันวาคมก็ได้คืนมาราวหนึ่งในสามของที่ร่วงไป เราคาดว่าขั้นต่อไปจะเอ่ยชื่อกลุ่มเส้นโค้งหรือขนาดกุญแจ ภายในไม่กี่สัปดาห์ ระหว่างนี้บิตคอยน์บน Bitkub น่าจะอยู่ระหว่างจุดต่ำวันที่ 5 ธันวาคม กับราคาปิดวันที่ 2 ธันวาคม ถ้ามีงานวิจัยที่ไปถึง secp256k1 ราคาน่าจะหลุดต่ำกว่าจุดต่ำวันที่ 5 ธันวาคม ถ้างานวิจัยบอกว่าเส้นโค้ง 256 บิตไม่เกี่ยว ราคาน่าจะขึ้นเกินราคาปิดวันที่ 2 ธันวาคม การคาดนี้อิงจังหวะของแต่ละขั้นที่ผ่านมา อิงคำว่าแบบที่อ่อนกว่าในข่าว และอิงว่าราคาเดือนนี้ขยับตามสิ่งที่มีคนพูด ไม่ได้ขยับตามวันที่ที่ตั้งไว้สำหรับการย้ายไปใช้กุญแจแบบใหม่ BN254 อาจไม่เกี่ยวกับสิ่งที่แล็บ AI ค้นพบเลยก็ได้ บทความของ Ethereum Foundation ไม่ได้โยงสองเรื่องนี้เข้าหากัน",
+ "signal": "btc",
+ "sources": [
+  {
+   "title": "A security warning about the BN254 curve",
+   "url": "https://blog.ethereum.org/2026/12/06/bn254-security-warning",
+   "publisher": "Ethereum Foundation Blog",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Anthropic, OpenAI discover 'serious' weakness in elliptic-curve cryptography: NYT",
+   "url": "https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185",
+   "publisher": "The Block",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "NSA asks Anthropic and OpenAI to keep elliptic curve finding quiet, but can't force them",
+   "url": "https://cryptobriefing.com/nsa-anthropic-openai-elliptic-curve-flaw/",
+   "publisher": "Crypto Briefing",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
+   "url": "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report",
+   "publisher": "Decrypt",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Bitkub market data (BTC_THB, 1 day)",
+   "url": "https://api.bitkub.com/tradingview/history?symbol=BTC_THB&resolution=1D",
+   "publisher": "Bitkub Online",
+   "date": "2026-12-11"
+  }
+ ],
+ "links": [
+  {
+   "href": "how/",
+   "en": "How keys and hashes work",
+   "th": "กุญแจและแฮชทำงานอย่างไร"
+  },
+  {
+   "href": "intel/",
+   "en": "Intel, with the 7 December note on the NSA and the labs",
+   "th": "บันทึกข่าวกรอง รวมบันทึก 7 ธันวาคม เรื่อง NSA และแล็บ AI"
+  },
+  {
+   "href": "markets/",
+   "en": "Markets, bitcoin in baht",
+   "th": "ตลาด ราคาบิตคอยน์เป็นบาท"
+  },
+  {
+   "href": "https://nanobotco.github.io/factoring/",
+   "en": "Factoring, plainly",
+   "th": "Factoring, plainly"
+  }
+ ]
+}
