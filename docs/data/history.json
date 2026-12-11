@@ -2262,6 +2262,30 @@
     }
    ],
    "confidence": "confirmed"
+  },
+  {
+   "date": "2026-12-06",
+   "era": "now",
+   "title": "Ethereum Foundation: the BN254 curve is insecure",
+   "title_th": "Ethereum Foundation: เส้นโค้ง BN254 ไม่ปลอดภัยแล้ว",
+   "what": "The Ethereum Foundation says BN254, the elliptic curve under SNARK proofs used by Tornado Cash, RAILGUN and Privacy Pools, should be treated as insecure, including against non-quantum attackers; Ethereum itself and ordinary wallets are not affected, and no attack or theft is reported. On 7 December the New York Times reports that the weakness Anthropic and OpenAI found is in elliptic curve cryptography, in a weaker version; secp256k1, bitcoin's curve, is not named.",
+   "what_th": "Ethereum Foundation บอกว่าควรถือว่า BN254 ไม่ปลอดภัยแล้ว แม้ผู้โจมตีจะไม่ได้ใช้คอมพิวเตอร์ควอนตัม BN254 เป็นเส้นโค้งวงรีที่ใช้ทำหลักฐาน SNARK ใน Tornado Cash, RAILGUN และ Privacy Pools ตัว Ethereum เองและกระเป๋าเงินทั่วไปไม่ได้รับผลกระทบ และไม่มีรายงานการโจมตีหรือการขโมย วันที่ 7 ธันวาคม New York Times รายงานว่าจุดอ่อนที่ Anthropic และ OpenAI ค้นพบอยู่ในการเข้ารหัสแบบเส้นโค้งวงรีแบบที่อ่อนกว่า ยังไม่มีใครเอ่ยชื่อ secp256k1 ซึ่งเป็นเส้นโค้งของบิตคอยน์",
+   "thailand": false,
+   "sources": [
+    {
+     "title": "A security warning about the BN254 curve",
+     "url": "https://blog.ethereum.org/2026/12/06/bn254-security-warning",
+     "publisher": "Ethereum Foundation Blog",
+     "date": "2026-12-06"
+    },
+    {
+     "title": "Anthropic, OpenAI discover 'serious' weakness in elliptic-curve cryptography: NYT",
+     "url": "https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185",
+     "publisher": "The Block",
+     "date": "2026-12-08"
+    }
+   ],
+   "confidence": "confirmed"
   }
  ],
  "prices": [
