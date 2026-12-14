@@ -2286,6 +2286,30 @@
     }
    ],
    "confidence": "confirmed"
+  },
+  {
+   "date": "2026-12-11",
+   "era": "now",
+   "title": "Ledger confirms its older Bitcoin app could leak Taproot keys",
+   "title_th": "Ledger ยืนยันว่าแอป Bitcoin รุ่นเก่าทำให้กุญแจ Taproot รั่วได้",
+   "what": "Ledger says bc1p accounts that sent bitcoin with a Bitcoin app older than 2.6.0 may have exposed keys: the one-time numbers in their signatures were uneven, and enough signatures reveal the key. Galaxy Research finds 22 addresses emptied between 1 and 10 December, 1.1 BTC in all, and counts 1,211 BTC in 51,855 addresses as the ceiling, all signing devices included. App 2.6.0 came out on 12 November. Recovery phrases are not affected, Ledger says.",
+   "what_th": "Ledger ระบุว่าบัญชี bc1p ที่เคยส่งบิตคอยน์ออกด้วยแอป Bitcoin รุ่นก่อน 2.6.0 อาจทำให้กุญแจรั่วแล้ว เพราะตัวเลขแบบใช้ครั้งเดียวในลายเซ็นสุ่มไม่สม่ำเสมอ และถ้ามีลายเซ็นมากพอก็คำนวณหากุญแจได้ Galaxy Research พบ 22 ที่อยู่ถูกถอนจนหมดระหว่าง 1 ถึง 10 ธันวาคม รวม 1.1 BTC และนับเพดานไว้ที่ 1,211 BTC ใน 51,855 ที่อยู่ โดยรวมอุปกรณ์ทุกยี่ห้อ แอป 2.6.0 ออกเมื่อ 12 พฤศจิกายน Ledger บอกว่าชุดคำกู้คืนไม่ได้รับผลกระทบ",
+   "thailand": false,
+   "sources": [
+    {
+     "title": "Ledger Confirms Flaw in Older Bitcoin App Can Expose Taproot Keys, Galaxy Says 1,211 BTC At Risk",
+     "url": "https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin",
+     "publisher": "Bitcoin Magazine",
+     "date": "2026-12-11"
+    },
+    {
+     "title": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
+     "url": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
+     "publisher": "The Block",
+     "date": "2026-12-11"
+    }
+   ],
+   "confidence": "confirmed"
   }
  ],
  "prices": [
