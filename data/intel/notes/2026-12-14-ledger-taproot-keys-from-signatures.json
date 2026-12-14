@@ -1,0 +1,87 @@
+{
+ "id": "2026-12-14-ledger-taproot-keys-from-signatures",
+ "date": "2026-12-14",
+ "order": 1,
+ "kind": "hack",
+ "title_en": "Older Ledger apps leaked bitcoin keys through signatures; the fix came 29 days before the notice",
+ "title_th": "แอป Ledger รุ่นเก่าทำให้กุญแจบิตคอยน์รั่วผ่านลายเซ็น ตัวแก้ออกก่อนประกาศ 29 วัน",
+ "dek_en": "Ledger confirmed on 11 December that bc1p accounts that sent bitcoin with an app older than 2.6.0 are potentially at risk. Galaxy Research found 22 addresses emptied, 1.1 BTC in all. Ledger says recovery phrases and bc1q are unaffected.",
+ "dek_th": "วันที่ 11 ธันวาคม Ledger ยืนยันว่าบัญชี Taproot (bc1p) ที่เคยส่งบิตคอยน์ออกด้วยแอปรุ่นก่อน 2.6.0 อาจมีความเสี่ยง Galaxy Research พบ 22 ที่อยู่ถูกถอนจนหมดตั้งแต่ 1 ธันวาคม รวม 1.1 BTC ส่วนชุดคำกู้คืนและที่อยู่แบบ bc1q นั้น Ledger บอกว่าไม่ได้รับผลกระทบ",
+ "body_en": [
+  "A Ledger is a small device that stores the keys to a person's coins away from the internet. Each time it sends bitcoin it signs, and each signature uses a one-time secret number, called a nonce. In older versions of Ledger's Bitcoin app the nonces for Taproot addresses, the ones starting with bc1p, were slightly uneven. Signatures stay on the public blockchain, and with enough of them from one address a computer can work out the key. Galaxy Research puts the line at about 55 signed inputs, an input being one piece of bitcoin spent. Developer Alex Hanley reported repeating it on his own Ledger after about 50 spends.",
+  "Robert Clarke, a developer who had been helping people with emptied addresses, posted the first public warning on 10 December. Ledger confirmed on 11 December. It says a bc1p account that has sent bitcoin with an app older than 2.6.0 is \"potentially at risk\" as a whole, and tells owners to update the app first, then move the coins, at best to a new recovery phrase made on the updated device. On the first Nano S it says to move them straight to a bc1q address. Addresses starting with bc1q, 3 or 1, bc1p accounts that have only received, and recovery phrases are not affected, it says. On 12 December press reports listed seven more Ledger apps with the same fault: Kaspa, Qtum, Acre, Babylon Vault, Core, Hashi and Solar.",
+  "Galaxy counted 51,855 bc1p addresses with 55 or more signed inputs before the fix, holding 1,211 BTC, near 1,950 million baht at Bitkub's price on 14 December. That is a ceiling: it includes addresses signed by any device or software. It found 22 addresses emptied between 1 and 10 December, 1.1 BTC in all, about 1.8 million baht. Ledger's own count on 11 December was about 1 BTC. A BigGo Finance report of 13 December gives a higher figure, about 11.5 BTC, plus collectibles and tokens worth about 22 BTC.",
+  "The repair was public before the warning. Ledger's code on GitHub shows the change to the nonces merged on 19 October. App 2.6.0 came out on 12 November, and its list of changes does not mention it. The first emptied addresses Galaxy found date from 1 December, 19 days later; Ledger's notice came 29 days after the release. Ledger told The Block that 2.6.0 was general security hardening, not a response to a known exploit."
+ ],
+ "body_th": [
+  "Ledger เป็นอุปกรณ์ชิ้นเล็กที่เก็บกุญแจของเหรียญไว้นอกอินเทอร์เน็ต ทุกครั้งที่ส่งบิตคอยน์ออก เครื่องจะเซ็นลายเซ็นหนึ่งครั้ง และแต่ละลายเซ็นใช้ตัวเลขลับแบบใช้ครั้งเดียว เรียกว่า nonce ในแอป Bitcoin ของ Ledger รุ่นเก่า ตัวเลขลับของที่อยู่แบบ Taproot ซึ่งขึ้นต้นด้วย bc1p สุ่มออกมาไม่สม่ำเสมอเล็กน้อย ลายเซ็นทุกอันค้างอยู่บนบล็อกเชนที่ใครก็ดูได้ ถ้ามีลายเซ็นจากที่อยู่เดียวกันมากพอ คอมพิวเตอร์ก็คำนวณย้อนกลับไปหากุญแจได้ Galaxy Research ประเมินว่าต้องมีราว 55 อินพุตที่เซ็นแล้ว (อินพุตคือบิตคอยน์หนึ่งก้อนที่ถูกใช้จ่าย) ส่วนนักพัฒนา Alex Hanley รายงานว่าลองทำซ้ำกับ Ledger ของตัวเองได้หลังใช้จ่ายราว 50 ครั้ง",
+  "Robert Clarke นักพัฒนาที่ช่วยคนซึ่งถูกถอนเหรียญจนหมด โพสต์เตือนต่อสาธารณะเป็นคนแรกเมื่อ 10 ธันวาคม และ Ledger ยืนยันในวันที่ 11 ธันวาคม บริษัทระบุว่าบัญชี bc1p ที่เคยส่งบิตคอยน์ออกด้วยแอปรุ่นก่อน 2.6.0 อาจมีความเสี่ยงทั้งบัญชี และบอกให้เจ้าของอัปเดตแอปก่อน แล้วค่อยย้ายเหรียญ ทางที่ Ledger แนะนำที่สุดคือย้ายไปชุดคำกู้คืนใหม่ที่สร้างบนเครื่องที่อัปเดตแล้ว ส่วน Nano S รุ่นแรก บริษัทบอกให้ย้ายไปที่อยู่แบบ bc1q ทันที Ledger บอกว่าที่อยู่ที่ขึ้นต้นด้วย bc1q, 3 หรือ 1 บัญชี bc1p ที่เคยรับเข้าอย่างเดียว และชุดคำกู้คืน ไม่ได้รับผลกระทบ วันที่ 12 ธันวาคม สื่อรายงานรายชื่อแอปของ Ledger อีกเจ็ดตัวที่มีปัญหาเดียวกัน คือ Kaspa, Qtum, Acre, Babylon Vault, Core, Hashi และ Solar",
+  "Galaxy นับที่อยู่ bc1p ที่เซ็นไปแล้วตั้งแต่ 55 อินพุตขึ้นไปก่อนมีตัวแก้ได้ 51,855 ที่อยู่ มีบิตคอยน์รวม 1,211 BTC หรือราว 1,950 ล้านบาทตามราคาบน Bitkub วันที่ 14 ธันวาคม ตัวเลขนี้เป็นเพดาน เพราะรวมที่อยู่ที่เซ็นด้วยอุปกรณ์หรือซอฟต์แวร์ยี่ห้ออื่นด้วย Galaxy พบ 22 ที่อยู่ถูกถอนจนหมดระหว่างวันที่ 1 ถึง 10 ธันวาคม รวม 1.1 BTC หรือราว 1.8 ล้านบาท ตัวเลขของ Ledger เองเมื่อ 11 ธันวาคมอยู่ที่ราว 1 BTC ส่วนรายงานของ BigGo Finance วันที่ 13 ธันวาคมให้ตัวเลขสูงกว่า คือราว 11.5 BTC บวกของสะสมและโทเคนมูลค่าราว 22 BTC",
+  "ตัวแก้เปิดให้เห็นก่อนคำเตือน โค้ดของ Ledger บน GitHub แสดงว่าการแก้เรื่อง nonce ถูกรวมเข้าระบบเมื่อ 19 ตุลาคม แอป 2.6.0 ออกเมื่อ 12 พฤศจิกายน โดยรายการสิ่งที่เปลี่ยนไม่ได้พูดถึงเรื่องนี้ ที่อยู่แรกๆ ที่ Galaxy พบว่าถูกถอนจนหมดอยู่ในวันที่ 1 ธันวาคม หรือ 19 วันต่อมา ส่วนประกาศของ Ledger ออกหลังแอปรุ่นแก้ 29 วัน Ledger บอก The Block ว่า 2.6.0 เป็นการเสริมความปลอดภัยทั่วไป ไม่ได้ทำขึ้นเพื่อรับมือการโจมตีที่รู้อยู่แล้ว"
+ ],
+ "shape": "s-curve",
+ "speed": "days",
+ "read_en": "Slow, then sudden, in days. The signatures piled up on the blockchain for as long as the older apps were in use; the emptying Galaxy found fits in ten days. It is the second hardware wallet this year to leak through its code, not its chip and not bitcoin's math: in August attackers took over $130 million from Coldcard wallets whose recovery phrases could be guessed. The guess: the count of emptied addresses goes on rising for some weeks, and the total stays a small part of the 1,211 BTC. It rests on three things: old signatures cannot be taken back, so the only change left is coins moving; many of the 51,855 addresses were signed by other devices; and owners are already moving. Ledger says a full technical report is coming. If it or Clarke's write-up lands while many addresses are still full, the pace picks up for a few days.",
+ "read_th": "ช้าแล้วพุ่งทันที ในหน่วยวัน ลายเซ็นสะสมอยู่บนบล็อกเชนตลอดเวลาที่คนใช้แอปรุ่นเก่า แต่การถอนที่ Galaxy พบเกิดขึ้นภายในสิบวัน นี่เป็นกระเป๋าฮาร์ดแวร์ยี่ห้อที่สองของปีนี้ที่รั่วทางโค้ด ไม่ใช่ที่ชิปและไม่ใช่ที่คณิตศาสตร์ของบิตคอยน์ เมื่อเดือนสิงหาคมผู้โจมตีเอาเงินไปกว่า 130 ล้านดอลลาร์จากกระเป๋า Coldcard ที่ชุดคำกู้คืนถูกเดาได้ เราคาดว่าจำนวนที่อยู่ที่ถูกถอนจะเพิ่มขึ้นต่อไปอีกหลายสัปดาห์ แต่ยอดรวมจะเป็นแค่ส่วนน้อยของ 1,211 BTC การคาดนี้อิงสามเรื่อง ลายเซ็นเก่าลบออกไม่ได้ สิ่งเดียวที่เปลี่ยนได้คือเหรียญถูกย้ายออก ที่อยู่จำนวนมากใน 51,855 แห่งเซ็นด้วยอุปกรณ์ยี่ห้ออื่น และเจ้าของเริ่มย้ายเหรียญกันแล้ว Ledger บอกว่าจะออกรายงานเทคนิคฉบับเต็ม ถ้ารายงานนั้นหรือบทวิเคราะห์ของ Clarke ออกมาตอนที่หลายที่อยู่ยังมีเหรียญเต็ม การถอนน่าจะเร็วขึ้นอีกช่วงไม่กี่วัน",
+ "sources": [
+  {
+   "title": "Ledger Confirms Flaw in Older Bitcoin App Can Expose Taproot Keys, Galaxy Says 1,211 BTC At Risk",
+   "url": "https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin",
+   "publisher": "Bitcoin Magazine",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
+   "url": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
+   "publisher": "The Block",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Improve BIP-340 conformance (pull request 574)",
+   "url": "https://github.com/LedgerHQ/app-bitcoin/pull/574",
+   "publisher": "Ledger, GitHub",
+   "date": "2026-10-19"
+  },
+  {
+   "title": "Changelog, Bitcoin app 2.6.0",
+   "url": "https://github.com/LedgerHQ/app-bitcoin/blob/2.6.0/CHANGELOG.md",
+   "publisher": "Ledger, GitHub",
+   "date": "2026-11-12"
+  },
+  {
+   "title": "Ledger Identifies Vulnerability in Seven More Apps",
+   "url": "https://forklog.com/en/ledger-identifies-vulnerability-in-seven-more-apps/",
+   "publisher": "ForkLog",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Ledger Taproot Flaw Spurs Rescue of 6,300+ Ordinals Inscriptions as Losses Reach 11.5 BTC",
+   "url": "https://finance.biggo.com/news/97254948-e57e-4ae3-a01d-61a24264df78",
+   "publisher": "BigGo Finance",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Bitkub market data (BTC_THB, 1 day)",
+   "url": "https://api.bitkub.com/tradingview/history?symbol=BTC_THB&resolution=1D",
+   "publisher": "Bitkub Online",
+   "date": "2026-12-14"
+  }
+ ],
+ "links": [
+  {
+   "href": "how/",
+   "en": "How keys and hashes work",
+   "th": "กุญแจและแฮชทำงานอย่างไร"
+  },
+  {
+   "href": "cards/",
+   "en": "Cards and hardware wallets",
+   "th": "บัตรและกระเป๋าฮาร์ดแวร์"
+  },
+  {
+   "href": "history/",
+   "en": "History, with the Coldcard flaw of August",
+   "th": "ประวัติ รวมช่องโหว่ Coldcard เดือนสิงหาคม"
+  }
+ ]
+}
