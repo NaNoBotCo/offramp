@@ -1,0 +1,76 @@
+{
+ "id": "2026-12-16-stablecoin-cap-draft-parliament-24-december",
+ "date": "2026-12-16",
+ "order": 1,
+ "kind": "rule",
+ "title_en": "SEC's 5 million baht stablecoin cap: still a draft 20 days on; Parliament hears it 24 December",
+ "title_th": "เพดานสเตเบิลคอยน์ 5 ล้านบาทของ ก.ล.ต. ยังเป็นร่าง 20 วันหลังปิดรับความเห็น สภาฯ เรียกแจง 24 ธันวาคม",
+ "dek_en": "On 14 December the SEC and the Bank of Thailand met the industry to revise the rules, naming no change. A House committee asks the SEC to wait, and says 31% of USDT trading value came from a few dozen traders.",
+ "dek_th": "วันที่ 14 ธันวาคม ก.ล.ต. และ ธปท. หารือกับสมาคมการค้าดิจิทัลไทยเพื่อปรับหลักเกณฑ์สเตเบิลคอยน์ แต่ยังไม่บอกว่าจะเปลี่ยนข้อไหน ส่วนหนังสือของ กมธ.การเงิน สภาฯ ขอให้ ก.ล.ต. ชะลอร่างไว้ก่อนจนกว่าจะได้ชี้แจง และระบุว่า 31% ของมูลค่าซื้อขาย USDT ในห้าเดือนมาจากผู้ค้าเพียงหลักสิบราย",
+ "body_en": [
+  "The draft the SEC opened for comment on 12 November 2026 has three parts: stablecoins such as USDT move in and out of a licensed Thai exchange only from and to the customer's own verified wallet; a cap of 5 million baht a day per person per exchange, deposits and withdrawals counted apart; and no outside liquidity providers (firms that stand ready to buy and sell) for stablecoin-to-baht trades. Comments closed 26 November. The target date in the draft is 27 February 2027, the day the SEC's Travel Rule (sender and receiver details travel with every transfer between exchanges) takes effect. As of 16 December no final rule has been issued.",
+  "On 26 November the House Finance Committee, chaired by Chut Kraiyuek, sent the SEC a most-urgent letter inviting it to Parliament on Thursday 24 December and asking it to wait on the draft until then. The letter agrees with the aim and disputes the tools: a scam victim told to move coins to their own wallet first, and then on to the scammer, passes the own-wallet check on the first step. It names the users the rule reaches: families sending money, freelancers paid from abroad, firms paying each other. It makes six proposals, among them a cap that triggers a closer review in place of a hard limit, and transfers between Thai exchanges allowed under the Travel Rule.",
+  "The letter's numbers are the ones the SEC's own figure leaves out. The SEC says more than 99% of investors move less than 5 million baht a day; the committee answers that a share of people is not a share of value. Of about 200,000 million baht of USDT traded in the first five months of 2026, about 31%, near 62,000 million baht, came from a few dozen traders with more than 1,000 million baht each. Daily trading on licensed exchanges averaged about 2,410 million baht in 2025, 2,068 million in September 2026 and 1,682 million in October, 30% under the 2025 average. USDT was 61% of trading in September and October, against 45% in September 2025. About 177,000 accounts traded, 5.5% of 3.19 million. The SEC gives foreign-currency stablecoins as 85% of the value licensed firms handled from January to May.",
+  "On 14 December the SEC's secretary-general, an assistant governor of the Bank of Thailand and the Thai Digital Trade Association's chairman met to revise the stablecoin rules. The SEC's account of the meeting names its aims, less risk of money laundering and of dodging the rules on money sent abroad, without blocking investment made in good faith. It names no change to the cap, the own-wallet rule or the date."
+ ],
+ "body_th": [
+  "ร่างที่ ก.ล.ต. เปิดรับฟังความเห็นเมื่อ 12 พฤศจิกายน 2569 มีสามส่วน หนึ่ง สเตเบิลคอยน์อย่าง USDT โอนเข้าและออกจากศูนย์ซื้อขายไทยที่มีใบอนุญาตได้เฉพาะจากและไปยังกระเป๋าของลูกค้าเองที่ยืนยันตัวตนแล้ว สอง เพดาน 5 ล้านบาทต่อวัน ต่อคน ต่อศูนย์ซื้อขาย นับฝากและถอนแยกกัน สาม ห้ามใช้ผู้ดูแลสภาพคล่องจากภายนอก (บริษัทที่คอยรับซื้อรับขาย) ในคู่สเตเบิลคอยน์กับบาท ปิดรับความเห็นวันที่ 26 พฤศจิกายน ร่างตั้งเป้าใช้วันที่ 27 กุมภาพันธ์ 2570 วันเดียวกับที่ Travel Rule ของ ก.ล.ต. มีผล (ข้อมูลผู้โอนและผู้รับต้องส่งไปพร้อมการโอนทุกครั้งระหว่างศูนย์ซื้อขาย) จนถึง 16 ธันวาคม ยังไม่มีประกาศฉบับจริง",
+  "วันที่ 26 พฤศจิกายน คณะกรรมาธิการการเงิน การคลัง สถาบันการเงินและตลาดการเงิน สภาผู้แทนราษฎร ซึ่งมีนายจุติ ไกรฤกษ์ เป็นประธาน ส่งหนังสือด่วนที่สุดเชิญ ก.ล.ต. ไปชี้แจงที่รัฐสภาวันพฤหัสบดีที่ 24 ธันวาคม และขอให้ชะลอการพิจารณาร่างไว้ก่อน หนังสือเห็นด้วยกับเป้าหมาย แต่แย้งเรื่องวิธี เช่น เหยื่อที่ถูกหลอกให้โอนเหรียญเข้ากระเป๋าตัวเองก่อน แล้วค่อยโอนต่อให้มิจฉาชีพ ผ่านการตรวจกระเป๋าของตนเองได้ในขั้นแรก หนังสือยังระบุคนที่จะโดนไปด้วย ทั้งครอบครัวที่ส่งเงินให้กัน ฟรีแลนซ์ที่รับเงินจากต่างประเทศ และธุรกิจที่จ่ายเงินให้กัน พร้อมข้อเสนอหกข้อ เช่น ให้เพดานเป็นจุดที่ต้องตรวจเข้มขึ้นแทนการห้ามเด็ดขาด และให้โอนระหว่างศูนย์ซื้อขายไทยได้ภายใต้ Travel Rule",
+  "ตัวเลขในหนังสือคือส่วนที่ตัวเลขของ ก.ล.ต. ไม่ได้พูดถึง ก.ล.ต. บอกว่าผู้ลงทุนกว่า 99% โอนไม่ถึง 5 ล้านบาทต่อวัน กมธ. ตอบว่าสัดส่วนคนไม่เท่ากับสัดส่วนมูลค่า จากการซื้อขาย USDT ราว 200,000 ล้านบาทในห้าเดือนแรกของปี 2569 ราว 31% หรือเกือบ 62,000 ล้านบาท มาจากผู้ค้าหลักสิบรายที่ซื้อขายเกิน 1,000 ล้านบาทต่อราย มูลค่าซื้อขายเฉลี่ยต่อวันในศูนย์ซื้อขายที่มีใบอนุญาตอยู่ที่ราว 2,410 ล้านบาทในปี 2568 ลดเป็น 2,068 ล้านบาทในเดือนกันยายน 2569 และ 1,682 ล้านบาทในเดือนตุลาคม ต่ำกว่าค่าเฉลี่ยปี 2568 อยู่ 30% ส่วน USDT ครองสัดส่วน 61% ของการซื้อขายในเดือนกันยายนและตุลาคม เทียบกับ 45% ในเดือนกันยายน 2568 มีบัญชีที่ซื้อขายจริงราว 177,000 บัญชี หรือ 5.5% จาก 3.19 ล้านบัญชี ส่วน ก.ล.ต. ระบุว่าสเตเบิลคอยน์สกุลเงินต่างประเทศคิดเป็น 85% ของมูลค่าธุรกรรมที่ผู้ประกอบธุรกิจดูแลในช่วงมกราคมถึงพฤษภาคม",
+  "วันที่ 14 ธันวาคม เลขาธิการ ก.ล.ต. ผู้ช่วยผู้ว่าการ ธปท. และนายกสมาคมการค้าดิจิทัลไทย หารือกันเพื่อปรับหลักเกณฑ์สเตเบิลคอยน์ ข่าวจาก ก.ล.ต. บอกเป้าหมายว่าลดความเสี่ยงฟอกเงินและการเลี่ยงกฎการโอนเงินไปต่างประเทศ โดยไม่ปิดกั้นการลงทุนโดยสุจริต แต่ไม่ได้บอกว่าจะเปลี่ยนเพดาน กฎกระเป๋าของตนเอง หรือวันบังคับใช้หรือไม่"
+ ],
+ "shape": "steps",
+ "speed": "months",
+ "read_en": "Step by step, in months, and the step after the draft has not come. Principles in September, a draft with numbers on 12 November, comments closed on 26 November; 20 days later the SEC and the central bank are still meeting the industry, and Parliament has asked for the step to wait. The market under the rule is shrinking and narrowing at once: daily trading on licensed exchanges 30% under the 2025 average, USDT up from 45% to 61% of it, a few dozen traders with near a third of USDT value. The guess: the own-wallet rule stays in the final text, because the SEC and the Bank of Thailand both name money sent abroad as the target and the own-wallet rule is the part that reaches it; the 5 million baht figure is the part most likely to change, toward a review trigger, since that is what the committee asks for and the 14 December statement speaks of not blocking investment made in good faith; and the final text comes after 24 December, which puts 27 February 2027 under pressure. Each part of the guess rests on statements, not a text; the 24 December hearing is the next date with a record.",
+ "read_th": "ทีละขั้น ในหน่วยเดือน และขั้นถัดจากร่างยังไม่มา หลักการเดือนกันยายน ร่างที่มีตัวเลขวันที่ 12 พฤศจิกายน ปิดรับความเห็น 26 พฤศจิกายน ผ่านไป 20 วัน ก.ล.ต. และ ธปท. ยังหารือกับภาคธุรกิจอยู่ และสภาขอให้รอไว้ก่อน ตลาดใต้กฎนี้ทั้งเล็กลงและแคบลงพร้อมกัน มูลค่าซื้อขายรายวันในศูนย์ซื้อขายที่มีใบอนุญาตต่ำกว่าค่าเฉลี่ยปี 2568 อยู่ 30% สัดส่วน USDT ขึ้นจาก 45% เป็น 61% และผู้ค้าหลักสิบรายครองเกือบหนึ่งในสามของมูลค่า USDT การคาดการณ์คือ กฎกระเป๋าของตนเองยังอยู่ในฉบับจริง เพราะทั้ง ก.ล.ต. และ ธปท. ชี้ว่าเป้าหมายคือเงินที่ไหลออกต่างประเทศ และกฎข้อนี้คือส่วนที่ไปถึงเป้านั้น ส่วนตัวเลข 5 ล้านบาทคือส่วนที่น่าจะเปลี่ยนมากที่สุด ไปเป็นจุดที่ต้องตรวจเข้มขึ้น เพราะเป็นข้อที่ กมธ. ขอ และข่าววันที่ 14 ธันวาคมพูดถึงการไม่ปิดกั้นการลงทุนโดยสุจริต และฉบับจริงจะออกหลัง 24 ธันวาคม ซึ่งทำให้วันที่ 27 กุมภาพันธ์ 2570 ตึงขึ้น ทุกส่วนของการคาดการณ์นี้ตั้งอยู่บนคำแถลง ไม่ใช่ตัวบท การประชุม กมธ. วันที่ 24 ธันวาคมคือวันถัดไปที่จะมีบันทึก",
+ "signal": "rules",
+ "sources": [
+  {
+   "title": "ก.ล.ต. ร่วม ธปท. หารือ TDO ปรับหลักกำกับดูแลธุรกรรม Stablecoin ลดเสี่ยงฟอกเงิน ไม่ปิดกั้นลงทุนสุจริต",
+   "url": "https://th.investing.com/news/cryptocurrency-news/article-858066",
+   "publisher": "Investing.com Thailand (Bitcoinaddict)",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "กมธ.การเงิน สภาฯ เชิญ ก.ล.ต. แจงร่างคุม Stablecoin 24 ธ.ค. ขอเลื่อนพิจารณา ห่วงห้ามโอนให้คนอื่น-เพดาน 5 ล้าน",
+   "url": "https://th.investing.com/news/cryptocurrency-news/article-844573",
+   "publisher": "Investing.com Thailand (Bitcoinaddict)",
+   "date": "2026-11-27"
+  },
+  {
+   "title": "ผ่าปม ก.ล.ต.-ธปท. ล็อกคอ stablecoin ทุบสภาพคล่องคริปโต 85% ก่อนขึ้นเขียง กมธ.การเงินฯ 24 ธ.ค.",
+   "url": "https://mgronline.com/stockmarket/detail/9690000118366",
+   "publisher": "MGR Online",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "ก.ล.ต. แจงผู้ลงทุนกว่า 99% ไม่ถูกกระทบ จากเกณฑ์คุมเพดานโอน Stablecoin ต่างประเทศ 5 ล้านบาทต่อวัน",
+   "url": "https://thestandard.co/sec-caps-foreign-stablecoin-transfers/",
+   "publisher": "THE STANDARD",
+   "date": "2026-11-18"
+  }
+ ],
+ "links": [
+  {
+   "href": "rules/",
+   "en": "Thai crypto rules and licensed exchanges",
+   "th": "กฎคริปโทของไทยและศูนย์ซื้อขายที่มีใบอนุญาต"
+  },
+  {
+   "href": "ramp/",
+   "en": "Routes to baht",
+   "th": "เส้นทางสู่เงินบาท"
+  },
+  {
+   "href": "intel/",
+   "en": "Earlier notes, with the 18 November draft",
+   "th": "บันทึกก่อนหน้า รวมร่างวันที่ 18 พฤศจิกายน"
+  },
+  {
+   "href_en": "https://hongdam.net/buy/?c=bank-account",
+   "href_th": "https://hongdam.net/th/buy/?c=bank-account",
+   "en": "Bank account opened with you, Hongdam",
+   "th": "เปิดบัญชีธนาคารไปด้วยกัน, Hongdam"
+  }
+ ]
+}
