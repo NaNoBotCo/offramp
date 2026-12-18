@@ -1,90 +1,90 @@
 {
  "fetched": {
   "llama_usdc_chains": {
-   "at": "2026-12-16T00:32:54+00:00",
+   "at": "2026-12-18T00:31:23+00:00",
    "source": "DefiLlama stablecoins.llama.fi/stablecoin/2 (weekly sample)"
   },
   "mempool_fees": {
-   "at": "2026-12-16T00:32:58+00:00",
+   "at": "2026-12-18T00:31:26+00:00",
    "source": "mempool.space /api/v1/mining/blocks/fee-rates/all"
   },
   "mempool_hashrate": {
-   "at": "2026-12-16T00:32:58+00:00",
+   "at": "2026-12-18T00:34:07+00:00",
    "source": "mempool.space /api/v1/mining/hashrate/1m"
   },
   "bitkub_usdc_thb": {
-   "at": "2026-12-16T00:32:36+00:00",
+   "at": "2026-12-18T00:31:05+00:00",
    "source": "Bitkub tradingview/history, resolution 1D, USDC_THB"
   },
   "bitkub_ticker": {
-   "at": "2026-12-16T00:32:37+00:00",
+   "at": "2026-12-18T00:31:06+00:00",
    "source": "Bitkub api/v3/market/ticker"
   },
   "bitkub_xrp_thb": {
-   "at": "2026-12-16T00:32:37+00:00",
+   "at": "2026-12-18T00:31:05+00:00",
    "source": "Bitkub tradingview/history, resolution 1D, XRP_THB"
   },
   "bitkub_kub_thb": {
-   "at": "2026-12-16T00:32:37+00:00",
+   "at": "2026-12-18T00:31:06+00:00",
    "source": "Bitkub tradingview/history, resolution 1D, KUB_THB"
   },
   "cg_global": {
-   "at": "2026-12-16T00:33:00+00:00",
+   "at": "2026-12-18T00:35:29+00:00",
    "source": "CoinGecko /global (demo key)"
   },
   "binance_btcusdt": {
-   "at": "2026-12-16T00:32:42+00:00",
+   "at": "2026-12-18T00:31:10+00:00",
    "source": "Binance data-api.binance.vision klines 1d BTCUSDT"
   },
   "bitkub_btc_thb": {
-   "at": "2026-12-16T00:32:35+00:00",
+   "at": "2026-12-18T00:31:03+00:00",
    "source": "Bitkub tradingview/history, resolution 1D, BTC_THB"
   },
   "llama_usdt_chains": {
-   "at": "2026-12-16T00:32:51+00:00",
+   "at": "2026-12-18T00:31:20+00:00",
    "source": "DefiLlama stablecoins.llama.fi/stablecoin/1 (weekly sample)"
   },
   "llama_stablecoins": {
-   "at": "2026-12-16T00:32:47+00:00",
+   "at": "2026-12-18T00:31:15+00:00",
    "source": "DefiLlama stablecoins.llama.fi/stablecoins"
   },
   "llama_stable_total": {
-   "at": "2026-12-16T00:32:48+00:00",
+   "at": "2026-12-18T00:31:16+00:00",
    "source": "DefiLlama stablecoins.llama.fi/stablecoincharts/all"
   },
   "bitkub_eth_thb": {
-   "at": "2026-12-16T00:32:36+00:00",
+   "at": "2026-12-18T00:31:04+00:00",
    "source": "Bitkub tradingview/history, resolution 1D, ETH_THB"
   },
   "bot_usd_thb": {
-   "at": "2026-12-16T00:32:47+00:00",
+   "at": "2026-12-18T00:31:15+00:00",
    "source": "Bank of Thailand API Stat-ExchangeRate v2 DAILY_AVG_EXG_RATE, USD (1 calls)"
   },
   "mempool_hashrate_3y": {
-   "at": "2026-12-14T08:26:42+00:00",
+   "at": "2026-12-18T00:35:28+00:00",
    "source": "mempool.space /api/v1/mining/hashrate/3y"
   },
   "bitkub_usdt_thb": {
-   "at": "2026-12-16T00:32:36+00:00",
+   "at": "2026-12-18T00:31:04+00:00",
    "source": "Bitkub tradingview/history, resolution 1D, USDT_THB"
   },
   "bitkub_sol_thb": {
-   "at": "2026-12-16T00:32:37+00:00",
+   "at": "2026-12-18T00:31:05+00:00",
    "source": "Bitkub tradingview/history, resolution 1D, SOL_THB"
   },
   "cg_markets": {
-   "at": "2026-12-16T00:32:59+00:00",
+   "at": "2026-12-18T00:35:29+00:00",
    "source": "CoinGecko /coins/markets vs_currency=thb (demo key)"
   },
   "binance_ethusdt": {
-   "at": "2026-12-16T00:32:46+00:00",
+   "at": "2026-12-18T00:31:14+00:00",
    "source": "Binance data-api.binance.vision klines 1d ETHUSDT"
   }
  },
  "premium": {
-  "days": 3135,
+  "days": 3137,
   "from": "2018-05-18",
-  "to": "2026-12-16",
+  "to": "2026-12-18",
   "median": -0.02,
   "p10": -1.88,
   "p90": 2.58,
@@ -139,10 +139,10 @@
     "days": 365
    },
    "2026": {
-    "median": -0.01,
+    "median": -0.0,
     "p10": -1.23,
     "p90": 1.22,
-    "days": 350
+    "days": 352
    }
   },
   "hot_year": {
@@ -154,13 +154,13 @@
   }
  },
  "usdt": {
-  "days": 2936,
+  "days": 2938,
   "from": "2018-11-12",
-  "to": "2026-12-16",
+  "to": "2026-12-18",
   "vs_mid_median": 0.03,
   "vs_tt_median": 0.52,
   "vs_tt_p10": -0.29,
-  "vs_tt_p90": 2.07,
+  "vs_tt_p90": 2.06,
   "beat_tt_share": 81.0,
   "bank_margin_median": 0.5,
   "by_year": {
@@ -206,41 +206,41 @@
    },
    "2026": {
     "vs_tt": 0.44,
-    "vs_mid": -0.07,
-    "days": 350
+    "vs_mid": -0.06,
+    "days": 352
    }
   },
   "last": {
-   "date": "2026-12-16",
-   "bitkub": 33.93,
-   "mid": 34.0221,
-   "tt": 33.8544,
-   "thb_1000_usdt": 33930,
-   "thb_1000_wire": 33854
+   "date": "2026-12-18",
+   "bitkub": 34.02,
+   "mid": 34.0229,
+   "tt": 33.8643,
+   "thb_1000_usdt": 34020,
+   "thb_1000_wire": 33864
   },
-  "year_vs_tt": 0.43,
-  "year_thb_per_10k": 1393
+  "year_vs_tt": 0.44,
+  "year_thb_per_10k": 1410
  },
  "btc": {
-  "date": "2026-12-16",
-  "thb": 1513061.46,
+  "date": "2026-12-18",
+  "thb": 1545280.78,
   "first_date": "2018-05-18",
   "first_thb": 263800,
   "ath_thb": 4045998.95,
   "ath_date": "2025-10-06",
-  "from_ath_pct": -62.6,
-  "multiple_since_first": 5.7,
-  "year_ago_thb": 2754421.22
+  "from_ath_pct": -61.8,
+  "multiple_since_first": 5.9,
+  "year_ago_thb": 2764066.52
  },
  "eth": {
-  "date": "2026-12-16",
-  "thb": 47234.71
+  "date": "2026-12-18",
+  "thb": 49494.16
  },
  "fx": {
-  "date": "2026-12-15",
-  "mid": 34.0221,
-  "tt": 33.8544,
-  "selling": 34.1897,
+  "date": "2026-12-17",
+  "mid": 34.0229,
+  "tt": 33.8643,
+  "selling": 34.1814,
   "min": [
    29.804,
    "2020-12-18"
@@ -251,43 +251,43 @@
   ]
  },
  "stable": {
-  "total_usd": 281998909494,
-  "count": 477,
+  "total_usd": 281976208102,
+  "count": 492,
   "top": [
    {
     "symbol": "USDT",
     "name": "Tether",
-    "usd": 172214925039,
-    "share": 61.1,
+    "usd": 171442163809,
+    "share": 60.8,
     "chains": [
      [
       "Tron",
-      90644279008,
-      52.6
+      89948608129,
+      52.5
      ],
      [
       "Ethereum",
-      65016042898,
-      37.8
+      65154351419,
+      38.0
      ],
      [
       "BSC",
-      9172592522,
-      5.3
+      9173694705,
+      5.4
      ],
      [
       "Solana",
-      2137014134,
+      2087331937,
       1.2
      ],
      [
       "Arbitrum",
-      948366654,
-      0.6
+      891754844,
+      0.5
      ],
      [
       "Polygon",
-      719671183,
+      709585581,
       0.4
      ]
     ],
@@ -296,110 +296,110 @@
    {
     "symbol": "USDC",
     "name": "USD Coin",
-    "usd": 68980086043,
-    "share": 24.5,
+    "usd": 69230439048,
+    "share": 24.6,
     "chains": [
      [
       "Ethereum",
-      43289609436,
-      62.8
+      43591953302,
+      63.0
      ],
      [
       "Solana",
-      6178041512,
+      6210983426,
       9.0
      ],
      [
       "Hyperliquid L1",
-      5571975590,
-      8.1
+      5558570180,
+      8.0
      ],
      [
       "Base",
-      4081711547,
-      5.9
+      4142835927,
+      6.0
      ],
      [
       "Arbitrum",
-      2085169522,
-      3.0
+      2031903742,
+      2.9
      ],
      [
       "Arc",
-      1910224843,
-      2.8
+      2018829803,
+      2.9
      ]
     ],
-    "chain_count": 68
+    "chain_count": 69
    },
    {
     "symbol": "USDe",
     "name": "Ethena USDe",
-    "usd": 4722209520,
+    "usd": 4695934245,
     "share": 1.7,
     "chains": [
      [
       "Ethereum",
-      2676517449,
-      56.7
+      2644527452,
+      56.3
      ],
      [
       "Ink",
-      568839290,
+      562665266,
       12.0
      ],
      [
       "Robinhood Chain",
-      275121721,
-      5.8
+      274743009,
+      5.9
      ],
      [
       "Solana",
-      268236263,
+      268055572,
       5.7
      ],
      [
       "Base",
-      244697731,
+      244599358,
       5.2
      ],
      [
       "Plasma",
-      212124660,
+      210743238,
       4.5
      ]
     ],
-    "chain_count": 15
+    "chain_count": 16
    },
    {
     "symbol": "USDS",
     "name": "Sky Dollar",
-    "usd": 4411566451,
+    "usd": 4416570671,
     "share": 1.6,
     "chains": [
      [
       "Ethereum",
-      4364413160,
+      4369429083,
       98.9
      ],
      [
       "Gnosis",
-      39090014,
+      39029776,
       0.9
      ],
      [
       "Base",
-      4123887,
+      4124717,
       0.1
      ],
      [
       "Solana",
-      3388209,
+      3435804,
       0.1
      ],
      [
       "Arbitrum",
-      550436,
+      550547,
       0.0
      ],
      [
@@ -413,37 +413,37 @@
    {
     "symbol": "DAI",
     "name": "Dai",
-    "usd": 3573288970,
+    "usd": 3575296052,
     "share": 1.3,
     "chains": [
      [
       "Ethereum",
-      3048373202,
+      3049079251,
       85.3
      ],
      [
       "Polygon",
-      446348069,
+      447799642,
       12.5
      ],
      [
       "BSC",
-      26000499,
+      25996243,
       0.7
      ],
      [
       "OP Mainnet",
-      13312392,
+      13310213,
       0.4
      ],
      [
       "Arbitrum",
-      10979782,
+      10954195,
       0.3
      ],
      [
       "PulseChain",
-      10002935,
+      9998933,
       0.3
      ]
     ],
@@ -452,22 +452,22 @@
    {
     "symbol": "RLUSD",
     "name": "Ripple USD",
-    "usd": 2914628591,
-    "share": 1.0,
+    "usd": 2964989556,
+    "share": 1.1,
     "chains": [
      [
       "Ethereum",
-      2156707636,
-      74.0
+      2228685704,
+      75.2
      ],
      [
       "XRPL",
-      739003871,
-      25.4
+      717080868,
+      24.2
      ],
      [
       "Base",
-      18916665,
+      19222566,
       0.6
      ],
      [
@@ -491,37 +491,37 @@
    {
     "symbol": "USDG",
     "name": "Global Dollar",
-    "usd": 2586008410,
+    "usd": 2597037756,
     "share": 0.9,
     "chains": [
      [
       "X Layer",
-      1068853368,
-      41.3
+      1087209975,
+      41.9
      ],
      [
       "Robinhood Chain",
-      660594885,
-      25.5
+      669248547,
+      25.8
      ],
      [
       "Ethereum",
-      406256178,
-      15.7
+      416892405,
+      16.1
      ],
      [
       "Solana",
-      341399351,
-      13.2
+      314678015,
+      12.1
      ],
      [
       "Arbitrum",
-      66459119,
+      66701878,
       2.6
      ],
      [
       "Ink",
-      40944005,
+      40901471,
       1.6
      ]
     ],
@@ -530,38 +530,38 @@
    {
     "symbol": "PYUSD",
     "name": "PayPal USD",
-    "usd": 2518609254,
+    "usd": 2530632721,
     "share": 0.9,
     "chains": [
      [
       "Ethereum",
-      1596556536,
-      63.4
+      1581867612,
+      62.5
      ],
      [
       "Solana",
-      668744339,
-      26.6
+      667085519,
+      26.4
      ],
      [
       "Arbitrum",
-      104895904,
-      4.2
+      104216077,
+      4.1
      ],
      [
       "Stellar",
-      67926048,
-      2.7
+      95512873,
+      3.8
      ],
      [
       "Flow",
-      34943141,
+      34871730,
       1.4
      ],
      [
       "Stable",
-      30289850,
-      1.2
+      31824372,
+      1.3
      ]
     ],
     "chain_count": 8
@@ -569,37 +569,37 @@
    {
     "symbol": "USD1",
     "name": "World Liberty Financial USD",
-    "usd": 2037141506,
+    "usd": 1994013324,
     "share": 0.7,
     "chains": [
      [
       "BSC",
-      911893389,
-      44.8
+      899746751,
+      45.1
      ],
      [
       "Ethereum",
-      559806053,
-      27.5
+      551537494,
+      27.7
      ],
      [
       "Solana",
-      516784713,
-      25.4
+      494073321,
+      24.8
      ],
      [
       "Abcore",
-      18550719,
+      18550111,
       0.9
      ],
      [
       "Aptos",
-      17754169,
+      17753588,
       0.9
      ],
      [
       "Tron",
-      10048018,
+      10047689,
       0.5
      ]
     ],
@@ -608,34 +608,34 @@
    {
     "symbol": "U",
     "name": "United Stables",
-    "usd": 1742183887,
+    "usd": 1751000354,
     "share": 0.6,
     "chains": [
      [
       "BSC",
-      1099202443,
-      63.1
+      1099088736,
+      62.8
      ],
      [
       "Ethereum",
-      558003532,
-      32.0
+      566942497,
+      32.4
      ],
      [
       "Tron",
-      54985649,
-      3.2
+      54979961,
+      3.1
      ],
      [
       "Robinhood Chain",
-      29992263,
+      29989160,
       1.7
      ]
     ],
     "chain_count": 4
    }
   ],
-  "usdt_tron_share": 52.6,
+  "usdt_tron_share": 52.5,
   "hist": [
    [
     "2017-11-29",
@@ -2524,9 +2524,13 @@
    [
     "2026-12-09",
     280210779309
+   ],
+   [
+    "2026-12-16",
+    280500265758
    ]
   ],
-  "year_growth_pct": -7.1,
+  "year_growth_pct": -7.3,
   "usdt_chain_hist": {
    "Tron": [
     [
@@ -4131,11 +4135,11 @@
     ],
     [
      1797292800,
-     90767723111.65701
+     90767723112
     ],
     [
-     1797292800,
-     90767723111.65701
+     1797465600,
+     90060282879.65701
     ]
    ],
    "Polygon": [
@@ -5440,8 +5444,8 @@
      719082347
     ],
     [
-     1797292800,
-     717153175.304134
+     1797465600,
+     717233269.752817
     ]
    ],
    "Ethereum": [
@@ -7334,8 +7338,12 @@
      65000800972
     ],
     [
-     1797292800,
-     65002410369.31972
+     1797379200,
+     65102074205
+    ],
+    [
+     1797465600,
+     65159574468.05999
     ]
    ],
    "BSC": [
@@ -8612,8 +8620,12 @@
      9185084201
     ],
     [
-     1797292800,
-     9185084201.148945
+     1797379200,
+     9185084237
+    ],
+    [
+     1797465600,
+     9185084236.870703
     ]
    ],
    "Avalanche": [
@@ -9746,8 +9758,8 @@
      355353618
     ],
     [
-     1797292800,
-     315353617.57747686
+     1797465600,
+     315333551.6709058
     ]
    ],
    "Arbitrum": [
@@ -10856,8 +10868,12 @@
      975765597
     ],
     [
-     1797292800,
-     1040864206.669384
+     1797379200,
+     949668332
+    ],
+    [
+     1797465600,
+     961586602.147574
     ]
    ],
    "Plasma": [
@@ -11118,8 +11134,12 @@
      620850919
     ],
     [
-     1797292800,
-     576954944.400266
+     1797379200,
+     567755144
+    ],
+    [
+     1797465600,
+     559366304.833751
     ]
    ],
    "TON": [
@@ -11653,11 +11673,11 @@
     ],
     [
      1797292800,
-     495787894.51
+     495787895
     ],
     [
-     1797292800,
-     495787894.51
+     1797465600,
+     475787894.51
     ]
    ],
    "Solana": [
@@ -12622,23 +12642,27 @@
      2084924485
     ],
     [
-     1797292800,
-     2139924431.7290406
+     1797465600,
+     2089923479.5542994
+    ],
+    [
+     1797465600,
+     2089923479.5542994
     ]
    ]
   }
  },
  "fees": {
-  "points": 6552,
+  "points": 6553,
   "from": "2009-01-03",
-  "to": "2026-12-16",
-  "last": 0,
+  "to": "2026-12-17",
+  "last": 2,
   "max": [
    "2011-03-23",
    1979
   ],
-  "median_last_year": 1.0,
-  "hashrate": 979345388199892200000,
+  "median_last_year": 1,
+  "hashrate": 958588827584859000000,
   "difficulty": 134676186573113.9,
   "vb_typical": 141
  },
@@ -12648,543 +12672,543 @@
   "top": [
    {
     "sym": "USDT",
-    "last": 33.93,
-    "chg": -0.5,
-    "thb_vol": 644677483.01,
+    "last": 34.02,
+    "chg": 0.21,
+    "thb_vol": 495891305.91,
     "shared": false
    },
    {
     "sym": "BTC",
-    "last": 1513061.46,
-    "chg": -3.11,
-    "thb_vol": 432782843.78,
+    "last": 1545280.78,
+    "chg": 2.85,
+    "thb_vol": 214180587.7,
     "shared": false
    },
    {
     "sym": "ETH",
-    "last": 47234.71,
-    "chg": -0.37,
-    "thb_vol": 105277145.87,
+    "last": 49494.16,
+    "chg": 6.9,
+    "thb_vol": 117439689.39,
     "shared": false
    },
    {
     "sym": "XRP",
-    "last": 25.2,
-    "chg": -1.22,
-    "thb_vol": 30187449.51,
+    "last": 26.28,
+    "chg": 5.58,
+    "thb_vol": 32741897.28,
     "shared": false
    },
    {
     "sym": "NEAR",
-    "last": 79.32,
-    "chg": 1.59,
-    "thb_vol": 24403810.42,
+    "last": 77.1,
+    "chg": 0.6,
+    "thb_vol": 17073927.44,
     "shared": false
    },
    {
     "sym": "DOGE",
-    "last": 1.5119,
-    "chg": -3.32,
-    "thb_vol": 16030678.3,
+    "last": 1.5721,
+    "chg": 4.91,
+    "thb_vol": 14745184.02,
     "shared": false
    },
    {
     "sym": "USDC",
-    "last": 33.97,
-    "chg": -0.44,
-    "thb_vol": 13763046.42,
+    "last": 34.05,
+    "chg": 0.24,
+    "thb_vol": 12246035.01,
     "shared": false
-   },
-   {
-    "sym": "BR",
-    "last": 10.67712,
-    "chg": -17.88,
-    "thb_vol": 13204233.72,
-    "shared": true
    },
    {
     "sym": "SOL",
-    "last": 1874.59,
-    "chg": -1.64,
-    "thb_vol": 10400782.26,
-    "shared": false
-   },
-   {
-    "sym": "STRK",
-    "last": 1.4996,
-    "chg": 3.01,
-    "thb_vol": 9028299.95,
-    "shared": true
-   },
-   {
-    "sym": "PEPE",
-    "last": 0.00011898,
-    "chg": -0.65,
-    "thb_vol": 7073967.85,
-    "shared": true
-   },
-   {
-    "sym": "EDEN",
-    "last": 2.0183,
-    "chg": -62.57,
-    "thb_vol": 6322924.27,
-    "shared": false
-   },
-   {
-    "sym": "ADA",
-    "last": 4.079,
-    "chg": 1.62,
-    "thb_vol": 5381511.53,
+    "last": 1925.09,
+    "chg": 4.41,
+    "thb_vol": 9839966.32,
     "shared": false
    },
    {
     "sym": "WLD",
-    "last": 6.325,
-    "chg": -4.87,
-    "thb_vol": 5315511.39,
+    "last": 7.729,
+    "chg": 18.87,
+    "thb_vol": 7234911.95,
+    "shared": false
+   },
+   {
+    "sym": "PEPE",
+    "last": 0.00013065,
+    "chg": 5.96,
+    "thb_vol": 6330500.28,
+    "shared": true
+   },
+   {
+    "sym": "ADA",
+    "last": 4.404,
+    "chg": 7.47,
+    "thb_vol": 5634473.72,
     "shared": false
    },
    {
     "sym": "LUNA",
-    "last": 0.001217,
-    "chg": -2.95,
-    "thb_vol": 4909603.62,
+    "last": 0.001286,
+    "chg": 5.32,
+    "thb_vol": 5356128.37,
     "shared": false
    },
    {
     "sym": "XAUT",
-    "last": 124980.88,
-    "chg": -0.04,
-    "thb_vol": 4526268.74,
+    "last": 124976.96,
+    "chg": 0.83,
+    "thb_vol": 4319749.59,
     "shared": false
    },
    {
-    "sym": "SUI",
-    "last": 18.04,
-    "chg": -3.84,
-    "thb_vol": 3737438.71,
-    "shared": false
-   },
-   {
-    "sym": "XLM",
-    "last": 3.975,
-    "chg": -1.75,
-    "thb_vol": 3457531.4,
-    "shared": false
-   },
-   {
-    "sym": "VVV",
-    "last": 773.231,
-    "chg": 6.49,
-    "thb_vol": 3216807.17,
+    "sym": "STRK",
+    "last": 1.4096,
+    "chg": 8.93,
+    "thb_vol": 4179499.49,
     "shared": true
    },
    {
-    "sym": "KUB",
-    "last": 14.35,
-    "chg": -0.69,
-    "thb_vol": 2785263.62,
+    "sym": "LIT",
+    "last": 83.631,
+    "chg": 4.62,
+    "thb_vol": 3937284.08,
+    "shared": true
+   },
+   {
+    "sym": "XLM",
+    "last": 4.106,
+    "chg": 6.73,
+    "thb_vol": 3726510.24,
     "shared": false
    },
    {
-    "sym": "OP",
-    "last": 2.04,
-    "chg": 0.99,
-    "thb_vol": 2733295.18,
+    "sym": "GALA",
+    "last": 0.03803,
+    "chg": 6.59,
+    "thb_vol": 3696103.18,
     "shared": false
    },
    {
-    "sym": "HYPE",
-    "last": 2111.83,
-    "chg": 1.83,
-    "thb_vol": 2668829.32,
+    "sym": "UNI",
+    "last": 137.67,
+    "chg": 4.61,
+    "thb_vol": 3680144.87,
     "shared": false
    },
    {
-    "sym": "CRV",
-    "last": 4.15,
-    "chg": 4.27,
-    "thb_vol": 2289685.57,
+    "sym": "CAP",
+    "last": 3.188633,
+    "chg": -20.33,
+    "thb_vol": 3621506.94,
+    "shared": true
+   },
+   {
+    "sym": "ENA",
+    "last": 4.018,
+    "chg": 15.56,
+    "thb_vol": 3090224.55,
+    "shared": false
+   },
+   {
+    "sym": "MOVR",
+    "last": 6.22,
+    "chg": -13.85,
+    "thb_vol": 3056144.71,
     "shared": false
    },
    {
     "sym": "LINK",
-    "last": 236.14,
-    "chg": 1.02,
-    "thb_vol": 2240397.49,
+    "last": 256.84,
+    "chg": 8.55,
+    "thb_vol": 3006075.26,
+    "shared": false
+   },
+   {
+    "sym": "BR",
+    "last": 12.92697,
+    "chg": 12.74,
+    "thb_vol": 2670155.58,
+    "shared": true
+   },
+   {
+    "sym": "EDEN",
+    "last": 2.0,
+    "chg": -1.61,
+    "thb_vol": 2521262.76,
     "shared": false
    }
   ],
-  "vol_total": 1401068109,
-  "usdt_share": 46.0
+  "vol_total": 1029445342,
+  "usdt_share": 48.2
  },
  "world": [
   {
    "sym": "BTC",
    "name": "Bitcoin",
-   "thb": 1511729,
-   "cap_thb": 30422634549596,
-   "chg24": -2.92251,
-   "chg1y": -48.71,
+   "thb": 1544301,
+   "cap_thb": 31060378506785,
+   "chg24": 2.24378,
+   "chg1y": -48.1139,
    "rank": 1
-  },
-  {
-   "sym": "USDT",
-   "name": "Tether",
-   "thb": 33.93,
-   "cap_thb": 5833127308518,
-   "chg24": -0.30617,
-   "chg1y": -0.1109,
-   "rank": 2
   },
   {
    "sym": "ETH",
    "name": "Ethereum",
-   "thb": 47193,
-   "cap_thb": 5771936577709,
-   "chg24": -0.23694,
-   "chg1y": -53.361,
+   "thb": 49441,
+   "cap_thb": 6044417480183,
+   "chg24": 6.07861,
+   "chg1y": -49.2994,
+   "rank": 2
+  },
+  {
+   "sym": "USDT",
+   "name": "Tether",
+   "thb": 34.02,
+   "cap_thb": 5841590030880,
+   "chg24": 0.154,
+   "chg1y": -0.1079,
    "rank": 3
   },
   {
    "sym": "USDC",
    "name": "USDC",
-   "thb": 33.95,
-   "cap_thb": 2343409540352,
-   "chg24": -0.28421,
-   "chg1y": -0.0575,
+   "thb": 34.04,
+   "cap_thb": 2358059294434,
+   "chg24": 0.16345,
+   "chg1y": -0.0617,
    "rank": 4
   },
   {
    "sym": "BNB",
    "name": "BNB",
-   "thb": 14665.36,
-   "cap_thb": 1928618953770,
-   "chg24": -1.16263,
-   "chg1y": -49.6931,
+   "thb": 14941.85,
+   "cap_thb": 1964212930624,
+   "chg24": 1.79466,
+   "chg1y": -48.4124,
    "rank": 5
   },
   {
    "sym": "XRP",
    "name": "XRP",
-   "thb": 25.19,
-   "cap_thb": 1605958829517,
-   "chg24": -1.00984,
-   "chg1y": -60.7981,
+   "thb": 26.34,
+   "cap_thb": 1678626843587,
+   "chg24": 5.42868,
+   "chg1y": -59.2615,
    "rank": 6
   },
   {
    "sym": "SOL",
    "name": "Solana",
-   "thb": 1876.52,
-   "cap_thb": 1117542284852,
-   "chg24": -1.37703,
-   "chg1y": -56.6107,
+   "thb": 1925.81,
+   "cap_thb": 1146705409434,
+   "chg24": 4.06294,
+   "chg1y": -54.6187,
    "rank": 7
   },
   {
    "sym": "FIGR_HELOC",
    "name": "Figure Heloc",
-   "thb": 35.43,
-   "cap_thb": 996947841258,
-   "chg24": 3.75363,
-   "chg1y": 1.117,
+   "thb": 34.31,
+   "cap_thb": 971555740907,
+   "chg24": 0.50863,
+   "chg1y": 0.6174,
    "rank": 8
   },
   {
    "sym": "TRX",
    "name": "TRON",
-   "thb": 9.5,
-   "cap_thb": 903118732075,
-   "chg24": 0.09148,
-   "chg1y": 0.1907,
+   "thb": 9.51,
+   "cap_thb": 904245155772,
+   "chg24": -0.17423,
+   "chg1y": -0.2875,
    "rank": 9
   },
   {
    "sym": "HYPE",
    "name": "Hyperliquid",
-   "thb": 2108.76,
-   "cap_thb": 500920959994,
-   "chg24": 2.73802,
-   "chg1y": 124.7669,
+   "thb": 2144.49,
+   "cap_thb": 509464768954,
+   "chg24": -1.90888,
+   "chg1y": 153.0024,
    "rank": 10
   },
   {
    "sym": "ZEC",
    "name": "Zcash",
-   "thb": 21003,
-   "cap_thb": 359084634690,
-   "chg24": -2.62273,
-   "chg1y": 49.6185,
+   "thb": 22631,
+   "cap_thb": 386741873686,
+   "chg24": 1.943,
+   "chg1y": 74.817,
    "rank": 11
   },
   {
    "sym": "LEO",
    "name": "LEO Token",
-   "thb": 321.63,
-   "cap_thb": 295857907814,
-   "chg24": -1.69793,
-   "chg1y": 2.6367,
+   "thb": 305.72,
+   "cap_thb": 281214677846,
+   "chg24": -1.81474,
+   "chg1y": 27.9113,
    "rank": 12
   },
   {
    "sym": "USDS",
    "name": "USDS",
-   "thb": 33.97,
-   "cap_thb": 252366288526,
-   "chg24": -0.24647,
-   "chg1y": 0.0766,
+   "thb": 34.06,
+   "cap_thb": 253249806340,
+   "chg24": 0.18156,
+   "chg1y": 0.0266,
    "rank": 13
   },
   {
    "sym": "DOGE",
    "name": "Dogecoin",
-   "thb": 1.51,
-   "cap_thb": 237290367837,
-   "chg24": -3.28768,
-   "chg1y": -65.7761,
+   "thb": 1.58,
+   "cap_thb": 247851209466,
+   "chg24": 4.85836,
+   "chg1y": -64.0042,
    "rank": 14
   },
   {
    "sym": "XMR",
    "name": "Monero",
-   "thb": 12010.2,
-   "cap_thb": 226325417528,
-   "chg24": 1.48278,
-   "chg1y": -14.3373,
+   "thb": 12376.12,
+   "cap_thb": 233219418779,
+   "chg24": 5.3492,
+   "chg1y": -14.3497,
    "rank": 15
-  },
-  {
-   "sym": "WBT",
-   "name": "WhiteBIT Coin",
-   "thb": 1566.93,
-   "cap_thb": 185729546600,
-   "chg24": -2.39056,
-   "chg1y": -20.8101,
-   "rank": 16
   },
   {
    "sym": "LINK",
    "name": "Chainlink",
-   "thb": 236.25,
-   "cap_thb": 181168593714,
-   "chg24": 0.55645,
-   "chg1y": -45.8276,
-   "rank": 17
+   "thb": 257.23,
+   "cap_thb": 197195144444,
+   "chg24": 8.29733,
+   "chg1y": -39.2776,
+   "rank": 16
   },
   {
-   "sym": "USDE",
-   "name": "Ethena USDe",
-   "thb": 33.95,
-   "cap_thb": 161361257851,
-   "chg24": -0.29421,
-   "chg1y": -0.0507,
-   "rank": 18
+   "sym": "WBT",
+   "name": "WhiteBIT Coin",
+   "thb": 1607.99,
+   "cap_thb": 190443460401,
+   "chg24": 2.9645,
+   "chg1y": -19.818,
+   "rank": 17
   },
   {
    "sym": "ADA",
    "name": "Cardano",
-   "thb": 4.08,
-   "cap_thb": 153493569124,
-   "chg24": 1.33345,
-   "chg1y": -68.9465,
-   "rank": 19
+   "thb": 4.4,
+   "cap_thb": 165516184285,
+   "chg24": 7.21779,
+   "chg1y": -65.5093,
+   "rank": 18
   },
   {
-   "sym": "DAI",
-   "name": "Dai",
-   "thb": 33.98,
-   "cap_thb": 142503053462,
-   "chg24": -0.20974,
-   "chg1y": 0.0871,
-   "rank": 20
+   "sym": "USDE",
+   "name": "Ethena USDe",
+   "thb": 34.03,
+   "cap_thb": 161748919701,
+   "chg24": 0.14289,
+   "chg1y": -0.0283,
+   "rank": 19
   },
   {
    "sym": "XLM",
    "name": "Stellar",
-   "thb": 3.98,
-   "cap_thb": 141785085324,
-   "chg24": -1.57881,
-   "chg1y": -47.0803,
+   "thb": 4.11,
+   "cap_thb": 146525650251,
+   "chg24": 6.59686,
+   "chg1y": -43.6132,
+   "rank": 20
+  },
+  {
+   "sym": "DAI",
+   "name": "Dai",
+   "thb": 34.07,
+   "cap_thb": 143284853245,
+   "chg24": 0.19208,
+   "chg1y": 0.0567,
    "rank": 21
   },
   {
    "sym": "BCH",
    "name": "Bitcoin Cash",
-   "thb": 6105.69,
-   "cap_thb": 122912654598,
-   "chg24": -1.43673,
-   "chg1y": -66.4524,
+   "thb": 6177.22,
+   "cap_thb": 124316847357,
+   "chg24": 2.79012,
+   "chg1y": -67.1299,
    "rank": 22
   },
   {
    "sym": "LTC",
    "name": "Litecoin",
-   "thb": 1383.7,
-   "cap_thb": 107840566263,
-   "chg24": 1.89354,
-   "chg1y": -47.4634,
+   "thb": 1396.77,
+   "cap_thb": 108847294534,
+   "chg24": 2.59001,
+   "chg1y": -46.1441,
    "rank": 23
   },
   {
    "sym": "NEAR",
    "name": "NEAR Protocol",
-   "thb": 79.38,
-   "cap_thb": 104338215959,
-   "chg24": 1.7538,
-   "chg1y": 50.697,
+   "thb": 77.12,
+   "cap_thb": 101365823612,
+   "chg24": 0.4664,
+   "chg1y": 49.7025,
    "rank": 24
-  },
-  {
-   "sym": "XAUT",
-   "name": "Tether Gold",
-   "thb": 124931,
-   "cap_thb": 101068904760,
-   "chg24": 0.10892,
-   "chg1y": -14.583,
-   "rank": 25
   },
   {
    "sym": "CC",
    "name": "Canton",
-   "thb": 2.49,
-   "cap_thb": 100080432169,
-   "chg24": 4.0006,
-   "chg1y": 1.9481,
+   "thb": 2.52,
+   "cap_thb": 101254990133,
+   "chg24": 3.0531,
+   "chg1y": -4.5671,
+   "rank": 25
+  },
+  {
+   "sym": "XAUT",
+   "name": "Tether Gold",
+   "thb": 125033,
+   "cap_thb": 101140794918,
+   "chg24": 0.81783,
+   "chg1y": -15.6441,
    "rank": 26
   },
   {
    "sym": "RLUSD",
    "name": "Ripple USD",
-   "thb": 33.96,
-   "cap_thb": 98977837890,
-   "chg24": -0.26928,
-   "chg1y": 0.0181,
+   "thb": 34.05,
+   "cap_thb": 100970918117,
+   "chg24": 0.17553,
+   "chg1y": -0.0008,
    "rank": 27
-  },
-  {
-   "sym": "USDG",
-   "name": "Global Dollar",
-   "thb": 33.97,
-   "cap_thb": 87855929918,
-   "chg24": -0.25689,
-   "chg1y": 0.0263,
-   "rank": 28
-  },
-  {
-   "sym": "USYC",
-   "name": "Circle USYC",
-   "thb": 38.97,
-   "cap_thb": 85639231728,
-   "chg24": -0.25486,
-   "chg1y": 3.3338,
-   "rank": 29
-  },
-  {
-   "sym": "PYUSD",
-   "name": "PayPal USD",
-   "thb": 33.97,
-   "cap_thb": 85388788528,
-   "chg24": -0.23912,
-   "chg1y": 0.0372,
-   "rank": 30
   },
   {
    "sym": "AVAX",
    "name": "Avalanche",
-   "thb": 187.56,
-   "cap_thb": 83838460889,
-   "chg24": -1.12349,
-   "chg1y": -55.4993,
-   "rank": 31
+   "thb": 203.54,
+   "cap_thb": 90980327064,
+   "chg24": 4.57799,
+   "chg1y": -50.2797,
+   "rank": 28
   },
   {
-   "sym": "USDY",
-   "name": "Ondo US Dollar Yield",
-   "thb": 39.27,
-   "cap_thb": 80466120976,
-   "chg24": -0.28309,
-   "chg1y": 5.0106,
-   "rank": 32
-  },
-  {
-   "sym": "EURSAFO",
-   "name": "Spiko Amundi Overnight Swap Fund (EUR)",
-   "thb": 37.27,
-   "cap_thb": 79184114722,
-   "chg24": -0.08661,
-   "chg1y": null,
-   "rank": 33
+   "sym": "USDG",
+   "name": "Global Dollar",
+   "thb": 34.06,
+   "cap_thb": 88469011668,
+   "chg24": 0.15789,
+   "chg1y": 0.0036,
+   "rank": 29
   },
   {
    "sym": "BTW",
    "name": "Bitway",
-   "thb": 109.69,
-   "cap_thb": 78785870198,
-   "chg24": -19.48693,
+   "thb": 121.28,
+   "cap_thb": 87117678744,
+   "chg24": -4.0048,
    "chg1y": null,
-   "rank": 34
+   "rank": 30
+  },
+  {
+   "sym": "PYUSD",
+   "name": "PayPal USD",
+   "thb": 34.06,
+   "cap_thb": 86262327128,
+   "chg24": 0.17353,
+   "chg1y": 0.0256,
+   "rank": 31
+  },
+  {
+   "sym": "USYC",
+   "name": "Circle USYC",
+   "thb": 39.08,
+   "cap_thb": 85883167125,
+   "chg24": 0.18195,
+   "chg1y": 3.3889,
+   "rank": 32
   },
   {
    "sym": "UNI",
    "name": "Uniswap",
-   "thb": 129.76,
-   "cap_thb": 78617754508,
-   "chg24": 0.1722,
-   "chg1y": -24.6726,
+   "thb": 137.74,
+   "cap_thb": 83412173392,
+   "chg24": 4.60297,
+   "chg1y": -19.6959,
+   "rank": 33
+  },
+  {
+   "sym": "USDY",
+   "name": "Ondo US Dollar Yield",
+   "thb": 39.4,
+   "cap_thb": 81075741682,
+   "chg24": 0.19125,
+   "chg1y": 5.0773,
+   "rank": 34
+  },
+  {
+   "sym": "SUI",
+   "name": "Sui",
+   "thb": 19.37,
+   "cap_thb": 80538039405,
+   "chg24": 7.91457,
+   "chg1y": -60.8799,
    "rank": 35
   },
   {
    "sym": "BUIDL",
    "name": "BlackRock USD Institutional Digital Liquidity Fund",
-   "thb": 33.97,
-   "cap_thb": 76985402315,
-   "chg24": -0.26424,
+   "thb": 34.06,
+   "cap_thb": 78908034676,
+   "chg24": 0.17647,
    "chg1y": 0.0,
    "rank": 36
   },
   {
-   "sym": "SUI",
-   "name": "Sui",
-   "thb": 18.05,
-   "cap_thb": 75077609486,
-   "chg24": -4.19158,
-   "chg1y": -63.702,
+   "sym": "EURSAFO",
+   "name": "Spiko Amundi Overnight Swap Fund (EUR)",
+   "thb": 37.25,
+   "cap_thb": 78751668785,
+   "chg24": 0.67873,
+   "chg1y": null,
    "rank": 37
   },
   {
    "sym": "GRAM",
    "name": "Gram (prev. Toncoin)",
-   "thb": 23.74,
-   "cap_thb": 69474528651,
-   "chg24": -4.37277,
-   "chg1y": -53.1303,
+   "thb": 25.92,
+   "cap_thb": 75792175446,
+   "chg24": 4.39758,
+   "chg1y": -48.7207,
    "rank": 38
-  },
-  {
-   "sym": "USD1",
-   "name": "USD1",
-   "thb": 33.93,
-   "cap_thb": 69293994555,
-   "chg24": -0.28876,
-   "chg1y": -0.0299,
-   "rank": 39
   },
   {
    "sym": "HBAR",
    "name": "Hedera",
-   "thb": 1.54,
-   "cap_thb": 68284788479,
-   "chg24": -1.13336,
-   "chg1y": -60.4526,
+   "thb": 1.63,
+   "cap_thb": 72130143500,
+   "chg24": 8.27561,
+   "chg1y": -57.1821,
+   "rank": 39
+  },
+  {
+   "sym": "USD1",
+   "name": "USD1",
+   "thb": 34.02,
+   "cap_thb": 68004560304,
+   "chg24": 0.15495,
+   "chg1y": -0.0459,
    "rank": 40
   }
  ],
  "global": {
-  "cap_usd": 1680748785179,
-  "btc_dom": 53.3,
-  "eth_dom": 10.1,
-  "coins": 20806
+  "cap_usd": 1705806873508,
+  "btc_dom": 53.2,
+  "eth_dom": 10.4,
+  "coins": 20763
  },
  "supply": {
   "cap": 20999999.9769,

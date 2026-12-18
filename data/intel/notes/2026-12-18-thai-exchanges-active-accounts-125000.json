@@ -1,0 +1,80 @@
+{
+ "id": "2026-12-18-thai-exchanges-active-accounts-125000",
+ "date": "2026-12-18",
+ "order": 1,
+ "kind": "market",
+ "title_en": "Thai exchanges: 177,000 accounts traded in October, 125,000 in November; trading value fell 3.6%",
+ "title_th": "กระดานเทรดไทย: บัญชีที่ซื้อขายจริง 177,000 ในเดือนตุลาคม เหลือ 125,000 ในพฤศจิกายน แต่มูลค่าซื้อขายลดแค่ 3.6%",
+ "dek_en": "The SEC's November report: 3.19 million accounts, 3.9% of them trading. Daily trading fell only to 1,622 million baht, so each active account traded about a third more. Client assets fell 20% to 61,262 million baht.",
+ "dek_th": "รายงานเดือนพฤศจิกายนของ ก.ล.ต.: บัญชีทั้งหมด 3.19 ล้านบัญชี มีแค่ 3.9% ที่ซื้อขายจริง มูลค่าซื้อขายต่อวันลดลงเพียงเล็กน้อยเหลือ 1,622 ล้านบาท แปลว่าแต่ละบัญชีที่ยังเทรดอยู่ซื้อขายมากขึ้นราวหนึ่งในสาม ส่วนทรัพย์สินลูกค้าลดลง 20% เหลือ 61,262 ล้านบาท",
+ "body_en": [
+  "The SEC's report on the digital asset market for November 2026, published on 11 December, counts 3.19 million accounts at Thai exchanges and 125,000 active ones, meaning accounts that placed at least one trade in the month. That is 3.9% of all accounts, and 29.32% fewer than October's 177,000. October had itself jumped 35.1% from September, from about 131,000 by Offrampt's arithmetic; October was the month of the Binance theft. The report's figures for earlier years: 166,000 active accounts for 2024 and 188,000 for 2025, against 2.43 million and 3.09 million accounts in all.",
+  "Money moved less than people did. Daily trading on Thai exchanges averaged 1,622 million baht in November, 3.55% under October's 1,682 million, and under the daily averages for 2025 (2,410 million) and 2024 (1,792 million). Spread over the active accounts, by Offrampt's arithmetic, each traded about 295,000 baht in October and about 389,000 in November, about a third more. Thai individuals made 51% of trading value in November, against 47% in October.",
+  "Client assets at the exchanges fell 20.08% in November to 61,262 million baht, after 76,651 million in October; the report gives 79,563 million for 2025 and 91,278 million for 2024. The fall is close to bitcoin's in the same month: the SEC puts bitcoin at 1,997,794 baht at the end of November, down 23.20%. On Bitkub, bitcoin closed at 1,555,000 baht on 17 December, 22% under that. Bitcoin trading on Bitkub alone ran about 367 million baht a day from 1 to 17 December, against about 232 million a day in November, by Offrampt's count from Bitkub's daily data (closing price times volume)."
+ ],
+ "body_th": [
+  "รายงานภาวะตลาดสินทรัพย์ดิจิทัลเดือนพฤศจิกายน 2569 ของ ก.ล.ต. ซึ่งออกมาเมื่อ 11 ธันวาคม นับบัญชีบนกระดานเทรดไทยได้ 3.19 ล้านบัญชี ในจำนวนนี้มี 125,000 บัญชีที่ Active คือส่งคำสั่งซื้อขายอย่างน้อยหนึ่งครั้งในเดือนนั้น คิดเป็น 3.9% ของบัญชีทั้งหมด และน้อยกว่าเดือนตุลาคมที่มี 177,000 บัญชีอยู่ 29.32% ส่วนเดือนตุลาคมเองพุ่งขึ้นมา 35.1% จากเดือนกันยายน ซึ่ง Offrampt คำนวณได้ราว 131,000 บัญชี และตุลาคมก็คือเดือนที่ Binance ถูกขโมยเหรียญ ตัวเลขปีก่อนๆ ในรายงาน: บัญชี Active 166,000 ในปี 2567 และ 188,000 ในปี 2568 จากบัญชีทั้งหมด 2.43 ล้านและ 3.09 ล้านบัญชีตามลำดับ",
+  "เงินขยับน้อยกว่าคน มูลค่าซื้อขายบนกระดานไทยเฉลี่ยวันละ 1,622 ล้านบาทในเดือนพฤศจิกายน ต่ำกว่าเดือนตุลาคมที่ 1,682 ล้านบาทอยู่ 3.55% และต่ำกว่าค่าเฉลี่ยต่อวันของปี 2568 (2,410 ล้านบาท) และปี 2567 (1,792 ล้านบาท) ถ้าเอามูลค่าซื้อขายทั้งเดือนหารด้วยจำนวนบัญชี Active ตามที่ Offrampt คำนวณ แต่ละบัญชีซื้อขายราว 295,000 บาทในเดือนตุลาคม และราว 389,000 บาทในเดือนพฤศจิกายน มากขึ้นราวหนึ่งในสาม คนไทยที่เป็นบุคคลธรรมดาทำมูลค่าซื้อขาย 51% ในเดือนพฤศจิกายน เทียบกับ 47% ในเดือนตุลาคม",
+  "ทรัพย์สินที่ลูกค้าฝากไว้กับกระดานเทรดลดลง 20.08% ในเดือนพฤศจิกายน เหลือ 61,262 ล้านบาท จาก 76,651 ล้านบาทในเดือนตุลาคม รายงานให้ตัวเลขปี 2568 ไว้ที่ 79,563 ล้านบาท และปี 2567 ที่ 91,278 ล้านบาท ตัวเลขที่ลดลงนี้ใกล้กับที่บิตคอยน์ลดลงในเดือนเดียวกัน ก.ล.ต. ให้ราคาบิตคอยน์ ณ สิ้นเดือนพฤศจิกายนไว้ที่ 1,997,794 บาท ลดลง 23.20% บน Bitkub บิตคอยน์ปิดที่ 1,555,000 บาทเมื่อ 17 ธันวาคม ต่ำกว่านั้นอีก 22% การซื้อขายบิตคอยน์บน Bitkub แห่งเดียวอยู่ที่ราววันละ 367 ล้านบาทในช่วง 1 ถึง 17 ธันวาคม เทียบกับราววันละ 232 ล้านบาทในเดือนพฤศจิกายน ตามที่ Offrampt นับจากข้อมูลรายวันของ Bitkub (ราคาปิดคูณปริมาณ)"
+ ],
+ "shape": "falling",
+ "speed": "months",
+ "read_en": "Falling, in months, for people faster than for money: active accounts down by close to a third in a month while trading value fell 3.6%, so trading sits with fewer accounts each trading more. Offrampt's note of 16 December gave the House Finance Committee's figure of 31% of USDT trading value from a few dozen traders; November's numbers point the same way. The longer shape is two lines moving apart: the register grows, from 2.43 million accounts in 2024 to 3.19 million now, while the accounts trading in a month shrink. The guess for the December report, due around mid-January: active accounts back above 125,000, and client assets under 55,000 million baht. It rests on three things. In October a sharp fall in bitcoin came with 35% more active accounts. Bitcoin trading on Bitkub from 1 to 17 December ran about 1.6 times November's daily average. And on 17 December bitcoin in baht stood 22% under the November close. A bitcoin close above 2 million baht on 31 December would break the half about assets.",
+ "read_th": "ขาลง ในหน่วยเดือน และคนลดเร็วกว่าเงิน บัญชี Active หายไปเกือบหนึ่งในสามภายในเดือนเดียว ขณะที่มูลค่าซื้อขายลดแค่ 3.6% การซื้อขายจึงไปอยู่กับบัญชีที่น้อยลง แต่แต่ละบัญชีเทรดมากขึ้น บันทึกของ Offrampt เมื่อ 16 ธันวาคมยกตัวเลขของคณะกรรมาธิการการเงินฯ สภาผู้แทนราษฎร ว่า 31% ของมูลค่าซื้อขาย USDT มาจากนักเทรดไม่กี่สิบราย ตัวเลขเดือนพฤศจิกายนชี้ไปทางเดียวกัน ภาพที่ยาวกว่านั้นคือเส้นสองเส้นที่แยกห่างกันออกไป ยอดบัญชีที่เปิดไว้เพิ่มขึ้นจาก 2.43 ล้านบัญชีในปี 2567 เป็น 3.19 ล้านบัญชีตอนนี้ แต่บัญชีที่ซื้อขายจริงในแต่ละเดือนกลับน้อยลง สำหรับรายงานเดือนธันวาคม ซึ่งน่าจะออกราวกลางเดือนมกราคม เราคาดว่าบัญชี Active จะกลับขึ้นไปเกิน 125,000 และทรัพย์สินลูกค้าจะต่ำกว่า 55,000 ล้านบาท การคาดนี้อิงสามอย่าง เดือนตุลาคม พอบิตคอยน์ร่วงแรง บัญชี Active ก็เพิ่มขึ้น 35% การซื้อขายบิตคอยน์บน Bitkub ช่วง 1 ถึง 17 ธันวาคมสูงราว 1.6 เท่าของค่าเฉลี่ยต่อวันในเดือนพฤศจิกายน และเมื่อ 17 ธันวาคม ราคาบิตคอยน์ในสกุลบาทต่ำกว่าราคาปิดสิ้นเดือนพฤศจิกายน 22% ถ้าบิตคอยน์ปิดเหนือ 2 ล้านบาทในวันที่ 31 ธันวาคม การคาดครึ่งที่ว่าด้วยทรัพย์สินลูกค้าก็ผิด",
+ "signal": "btc",
+ "sources": [
+  {
+   "title": "ตลาดสินทรัพย์ดิจิทัลไทย พ.ย. 69 เทรดวันละ 1,622 ล้าน บัญชีแอคทีฟลด 29.32%",
+   "url": "https://www.thansettakij.com/finance/wealth-tech/675688",
+   "publisher": "ฐานเศรษฐกิจ (Thansettakij)",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "ก.ล.ต. เปิดภาพรวมคริปโทฯ พ.ย. บัญชีเทรดไทยร่วง 29.32% ฉุดทรัพย์สินลูกค้าหดเหลือ 6.13 หมื่นล้านบาท",
+   "url": "https://siamblockchain.com/2026/12/11/thai-sec-nov-2026-crypto-report-active-accounts-drop-customer-assets-shrink/",
+   "publisher": "Siam Blockchain",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "ตลาดคริปโตไทยวิกฤต บัญชีร้าง 96% สภาพคล่องหด เงินหาย 3 หมื่นล้านใน 2 ปี",
+   "url": "https://mgronline.com/stockmarket/detail/9690000117311",
+   "publisher": "MGR Online",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "ตลาดคริปโตไทย ต.ค. 69 ยอดซื้อขายเฉลี่ยวันละ 1.68 พันล้าน ลดลง 18.68%",
+   "url": "https://www.thansettakij.com/finance/wealth-tech/673916",
+   "publisher": "ฐานเศรษฐกิจ (Thansettakij)",
+   "date": "2026-11-16"
+  },
+  {
+   "title": "Bitkub market data (BTC_THB, 1 day)",
+   "url": "https://api.bitkub.com/tradingview/history?symbol=BTC_THB&resolution=1D&from=1793491200&to=1797552000",
+   "publisher": "Bitkub Online",
+   "date": "2026-12-18"
+  }
+ ],
+ "links": [
+  {
+   "href": "markets/",
+   "en": "The market in baht",
+   "th": "ตลาดในสกุลบาท"
+  },
+  {
+   "href": "rules/",
+   "en": "Thai crypto rules and licensed exchanges",
+   "th": "กฎคริปโทของไทยและศูนย์ซื้อขายที่มีใบอนุญาต"
+  },
+  {
+   "href": "intel/",
+   "en": "Earlier notes, with the 16 December stablecoin cap",
+   "th": "บันทึกก่อนหน้า รวมเรื่องเพดานสเตเบิลคอยน์วันที่ 16 ธันวาคม"
+  },
+  {
+   "href_en": "https://hongdam.net/buy/?c=bank-account",
+   "href_th": "https://hongdam.net/th/buy/?c=bank-account",
+   "en": "Bank account opened with you, Hongdam",
+   "th": "เปิดบัญชีธนาคารไปด้วยกัน, Hongdam"
+  }
+ ]
+}
