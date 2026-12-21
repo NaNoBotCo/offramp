@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-21-coins-th-suspended-11-january",
+ "date": "2026-12-21",
+ "order": 1,
+ "kind": "rule",
+ "title_en": "Coins TH, licensed since 2019, is suspended until the SEC lets it reopen; its deadline is 11 January",
+ "title_th": "Coins TH ที่มีใบอนุญาตตั้งแต่ปี 2562 ถูก ก.ล.ต. สั่งระงับธุรกิจ เส้นตายแก้ไข 11 มกราคม",
+ "dek_en": "New sign-ups, deposits and conversions stopped on 12 December. Customers can still withdraw baht and coins. Two earlier Thai exchanges suspended under the same section, Huobi Thailand and Zipmex, both lost their licences.",
+ "dek_th": "ตั้งแต่ 12 ธันวาคม Coins TH หยุดรับสมาชิกใหม่ หยุดรับฝาก และหยุดแปลงเหรียญ แต่ลูกค้ายังถอนเงินบาทและเหรียญได้ ก่อนหน้านี้มี Huobi Thailand และ Zipmex ที่ถูกสั่งระงับด้วยมาตราเดียวกัน และสุดท้ายเสียใบอนุญาตทั้งคู่",
+ "body_en": [
+  "Coins TH runs coins.co.th, where people buy and sell coins with baht. It is a broker and dealer, and its SEC licences date from 4 January 2019, the same day as Bitkub's. On 11 December the SEC board ordered it to suspend its digital asset business from 12 December. The company's notice says new registrations, deposits of baht and coins, and its conversion service (Convert on its site) have stopped, and withdrawals run as usual. The SEC says customers must be able to withdraw at any time, and that it follows their coins on the blockchain every day.",
+  "The SEC's list is about how the firm is run. Coins TH has shareholders the SEC has not approved. Its board is below the required number after directors resigned, and it has no audit committee, the group that checks the accounts and controls. Its accounts for 2024 and 2025 have not been filed. The SEC also wants fixes to its IT, to the system that stores customers' coins, to its daily and monthly reports, and to work it hands to outside firms. The reports give no number of customers and no value for their assets.",
+  "The dates run in steps. On 5 November the SEC board gave Coins TH until 8 December. The fixes were incomplete, so on 11 December the board moved to the second step of section 35 of the 2018 digital asset decree: suspension. Fixes are now due by 11 January 2027, and reopening needs the board's permission. The third step in that section lets the finance minister revoke the licence when the SEC board recommends it.",
+  "Two earlier cases went through all three steps. Zipmex was suspended from 2 February 2024. The SEC board recommended revocation on 21 February, and the licence ended on 28 May, 116 days after the suspension began. Huobi Thailand was ordered to suspend on 29 April 2021, had that extended in June, and closed for good on 1 July 2022 after its licence was revoked. It said then that there were customers it could not reach."
+ ],
+ "body_th": [
+  "Coins TH คือเจ้าของ coins.co.th ที่คนไทยใช้ซื้อขายเหรียญด้วยเงินบาท เป็นนายหน้าและผู้ค้าที่ได้ใบอนุญาตลงวันที่ 4 มกราคม 2562 วันเดียวกับ Bitkub เมื่อ 11 ธันวาคม คณะกรรมการ ก.ล.ต. สั่งให้บริษัทระงับธุรกิจสินทรัพย์ดิจิทัลชั่วคราวตั้งแต่ 12 ธันวาคม ประกาศของบริษัทบอกว่าหยุดรับสมาชิกใหม่ หยุดรับฝากทั้งเงินบาทและเหรียญ และหยุดบริการแปลงสินทรัพย์ (Convert) ส่วนการถอนยังทำได้ตามปกติ ด้าน ก.ล.ต. ระบุว่าบริษัทต้องให้ลูกค้าถอนทรัพย์สินได้ตลอดเวลา และ ก.ล.ต. ตามดูเหรียญของลูกค้าบนบล็อกเชนทุกวัน",
+  "เรื่องที่ ก.ล.ต. ให้แก้เป็นเรื่องการบริหารบริษัท มีผู้ถือหุ้นที่ยังไม่ได้รับความเห็นชอบ กรรมการลาออกจนเหลือไม่ครบตามเกณฑ์ ไม่มีคณะกรรมการตรวจสอบซึ่งเป็นชุดที่คอยดูงบและระบบควบคุมภายใน และยังไม่ได้ส่งงบการเงินปี 2567 กับ 2568 นอกจากนี้ยังต้องแก้ระบบไอที ระบบเก็บรักษาเหรียญของลูกค้า รายงานประจำวันและประจำเดือนที่ต้องส่ง ก.ล.ต. และการจ้างคนนอกทำงานแทน ข่าวที่ออกมาไม่ได้บอกว่ามีลูกค้ากี่ราย หรือทรัพย์สินลูกค้ามีมูลค่าเท่าไร",
+  "เรื่องนี้เดินมาทีละขั้น วันที่ 5 พฤศจิกายน คณะกรรมการ ก.ล.ต. ให้เวลา Coins TH แก้ไขถึง 8 ธันวาคม พอครบกำหนดแล้วยังแก้ไม่ครบ วันที่ 11 ธันวาคมจึงขยับไปขั้นที่สองของมาตรา 35 ใน พ.ร.ก. สินทรัพย์ดิจิทัล พ.ศ. 2561 คือสั่งระงับธุรกิจ กำหนดใหม่คือ 11 มกราคม 2570 และจะเปิดได้อีกครั้งเมื่อคณะกรรมการ ก.ล.ต. อนุญาต ส่วนขั้นที่สามของมาตรานี้ รัฐมนตรีคลังเพิกถอนใบอนุญาตได้เมื่อคณะกรรมการ ก.ล.ต. เสนอ",
+  "ก่อนหน้านี้มีสองรายที่เดินครบทั้งสามขั้น Zipmex ถูกระงับตั้งแต่ 2 กุมภาพันธ์ 2567 คณะกรรมการ ก.ล.ต. เสนอให้เพิกถอนใบอนุญาตเมื่อ 21 กุมภาพันธ์ และใบอนุญาตสิ้นสุดวันที่ 28 พฤษภาคม นับจากวันเริ่มระงับได้ 116 วัน ส่วน Huobi Thailand ถูกสั่งระงับเมื่อ 29 เมษายน 2564 ถูกขยายเวลาระงับในเดือนมิถุนายน แล้วปิดถาวรวันที่ 1 กรกฎาคม 2565 หลังถูกเพิกถอนใบอนุญาต ตอนนั้นบริษัทบอกว่ายังมีลูกค้าที่ติดต่อไม่ได้"
+ ],
+ "shape": "steps",
+ "speed": "weeks",
+ "read_en": "Step by step, about a month a step: an order on 5 November, a suspension on 12 December, a deadline on 11 January. Our guess is that Coins TH is still suspended on 12 January, and that the next news is either more time, as Huobi Thailand got in 2021, or a recommendation to revoke, as Zipmex got after 19 days. The guess rests on the first deadline passing with the work unfinished, on the size of the list (two years of accounts, new directors, shareholders to approve), and on how the two earlier cases ended. One difference counts the other way: Zipmex was short of the capital the law requires, and the reports on Coins TH name no shortage of money. A notice from the SEC board letting it reopen by 11 January would prove the guess wrong.",
+ "read_th": "เดินเป็นขั้น ขั้นละราวหนึ่งเดือน สั่งให้แก้ 5 พฤศจิกายน สั่งระงับ 12 ธันวาคม เส้นตาย 11 มกราคม เราเดาว่าวันที่ 12 มกราคม Coins TH จะยังถูกระงับอยู่ และข่าวถัดไปน่าจะเป็นการขยายเวลาแบบที่ Huobi Thailand ได้ในปี 2564 หรือไม่ก็การเสนอเพิกถอนใบอนุญาตแบบ Zipmex ซึ่งเกิดขึ้นหลังถูกระงับ 19 วัน ที่เดาแบบนี้เพราะเส้นตายแรกผ่านไปโดยยังแก้ไม่ครบ รายการที่ต้องแก้ก็ยาว ทั้งงบการเงินสองปี กรรมการชุดใหม่ และผู้ถือหุ้นที่ต้องขอความเห็นชอบ และสองรายก่อนหน้าก็จบด้วยการเสียใบอนุญาต แต่มีข้อหนึ่งที่ต่างออกไป Zipmex มีเงินกองทุนต่ำกว่าที่กฎหมายกำหนด ขณะที่ข่าวของ Coins TH ไม่ได้พูดถึงการขาดเงิน ถ้าคณะกรรมการ ก.ล.ต. อนุญาตให้เปิดได้ภายใน 11 มกราคม ก็แปลว่าเราเดาผิด",
+ "signal": "rules",
+ "lead_until": "2027-01-11",
+ "sources": [
+  {
+   "title": "Coins TH ถูกสั่งระงับชั่วคราว ก.ล.ต. สั่งแก้ข้อบกพร่องภายใน 11 ม.ค. 70",
+   "url": "https://www.thansettakij.com/finance/675729",
+   "publisher": "ฐานเศรษฐกิจ (Thansettakij)",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Important Announcement: coins.co.th Temporarily Suspends New Registrations, Deposits, and Conversions",
+   "url": "https://www.coins.co.th/en-th/blog/important-announcement-coins-co-th-temporarily-suspends-new-registrations-deposits-and-conversions",
+   "publisher": "Coins TH",
+   "date": "undated"
+  },
+  {
+   "title": "ก.ล.ต. งัดมาตรา 35 สั่งเบรกธุรกิจ Coins TH ชั่วคราว ขีดเส้น 11 ม.ค. 70 สางปมผู้ถือหุ้น-บอร์ดแหว่ง-งบค้าง 2 ปี",
+   "url": "https://mgronline.com/stockmarket/detail/9690000117313",
+   "publisher": "MGR Online",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "ก.ล.ต. สั่ง Zipmex ระงับการให้บริการชั่วคราว เนื่องจากไม่สามารถแก้ไขการดำเนินงานที่บกพร่องตามสั่ง",
+   "url": "https://www.thairath.co.th/money/investment/digital_assets/2760221",
+   "publisher": "Thairath Money",
+   "date": "2024-02-02"
+  },
+  {
+   "title": "รมว.คลัง เซ็นคำสั่งยึดไลเซ่นส์ Zipmex มีผลตั้งแต่ 28 พ.ค.67 จี้คืนสินทรัพย์ดิจิทัลให้ลูกค้า",
+   "url": "https://www.infoquest.co.th/?p=405111",
+   "publisher": "InfoQuest",
+   "date": "2024-06-10"
+  },
+  {
+   "title": "ก.ล.ต.สั่ง Huobi ระงับให้บริการศูนย์ซื้อขายสินทรัพย์ดิจิทัลชั่วคราว",
+   "url": "https://www.bangkokbiznews.com/news/942953",
+   "publisher": "กรุงเทพธุรกิจ (Bangkokbiznews)",
+   "date": "2021-06-11"
+  },
+  {
+   "title": "Huobi Shutting Down in Thailand Following Agency Ruling",
+   "url": "https://decrypt.co/103088/huobi-shutting-down-in-thailand-following-agency-ruling",
+   "publisher": "Decrypt",
+   "date": "2022-06-16"
+  }
+ ],
+ "links": [
+  {
+   "href": "rules/",
+   "en": "Thai crypto rules and licensed firms",
+   "th": "กฎคริปโทของไทยและบริษัทที่มีใบอนุญาต"
+  },
+  {
+   "href": "ramp/",
+   "en": "Routes to baht",
+   "th": "เส้นทางสู่เงินบาท"
+  },
+  {
+   "href": "frozen/",
+   "en": "Frozen",
+   "th": "ถอนไม่ได้"
+  },
+  {
+   "href_en": "https://hongdam.net/buy/?c=bank-account",
+   "href_th": "https://hongdam.net/th/buy/?c=bank-account",
+   "en": "Bank account opened with you, Hongdam",
+   "th": "เปิดบัญชีธนาคารไปด้วยกัน, Hongdam"
+  }
+ ]
+}
