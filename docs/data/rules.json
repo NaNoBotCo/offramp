@@ -846,8 +846,8 @@
    "licence_th": "นายหน้า",
    "since": "2019-01-04",
    "status": "licensed",
-   "notes": "Crypto broker and crypto dealer licences dated 4 Jan 2019.",
-   "notes_th": "ใบอนุญาตนายหน้าและผู้ค้าคริปโตเคอร์เรนซี ลงวันที่ 4 ม.ค. 2019",
+   "notes": "Crypto broker and crypto dealer licences dated 4 Jan 2019. Business suspended by SEC order from 12 Dec 2026, with fixes due by 11 Jan 2027; customer withdrawals stay open.",
+   "notes_th": "ใบอนุญาตนายหน้าและผู้ค้าคริปโตเคอร์เรนซี ลงวันที่ 4 ม.ค. 2019 ก.ล.ต. สั่งระงับธุรกิจชั่วคราวตั้งแต่ 12 ธ.ค. 2026 กำหนดแก้ไขภายใน 11 ม.ค. 2027 ลูกค้ายังถอนทรัพย์สินได้",
    "source": {
     "title": "SEC company licence record",
     "url": "https://market.sec.or.th/LicenseCheck/CompanyDetail/0000028741",
@@ -2377,6 +2377,13 @@
    "event": "The SEC and the Bank of Thailand meet the Thai Digital Trade Association to revise the stablecoin transaction rules after the consultation; the statement names no change to the cap, the own-wallet rule or the date.",
    "event_th": "ก.ล.ต. และ ธปท. หารือกับสมาคมการค้าดิจิทัลไทยเพื่อปรับหลักเกณฑ์ธุรกรรมสเตเบิลคอยน์หลังรับฟังความเห็น โดยไม่ระบุการเปลี่ยนเพดาน กฎกระเป๋าของตนเอง หรือวันบังคับใช้",
    "source_url": "https://th.investing.com/news/cryptocurrency-news/article-858066",
+   "confidence": "confirmed"
+  },
+  {
+   "date": "2026-12-12",
+   "event": "The SEC suspends the business of Coins TH (coins.co.th), a broker and dealer licensed since 2019, after it missed an 8 December deadline to fix its board, shareholder approval, systems and overdue accounts; the next deadline is 11 January 2027 and customer withdrawals stay open.",
+   "event_th": "ก.ล.ต. สั่งให้ Coins TH (coins.co.th) นายหน้าและผู้ค้าที่มีใบอนุญาตตั้งแต่ปี 2019 ระงับธุรกิจชั่วคราว หลังแก้ไขเรื่องกรรมการ การขอความเห็นชอบผู้ถือหุ้น ระบบงาน และงบการเงินที่ค้างไม่ทันกำหนด 8 ธันวาคม กำหนดถัดไปคือ 11 มกราคม 2027 ลูกค้ายังถอนทรัพย์สินได้",
+   "source_url": "https://www.thansettakij.com/finance/675729",
    "confidence": "confirmed"
   }
  ],
