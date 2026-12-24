@@ -19,7 +19,7 @@ python3 tools/intel_check.py "$f"
 slug=$(python3 -c 'import json,re,sys;print(re.sub(r"^\d{4}-\d{2}-\d{2}-","",json.load(open(sys.argv[1]))["id"]))' "$f")
 title=$(python3 -c 'import json,sys;print(json.load(open(sys.argv[1]))["title_en"])' "$f")
 git add data/intel docs
-git commit -q -m "Intel: $title" -m "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>" || true
+git commit -q -m "Intel: $title" || true
 
 branch=$(git rev-parse --abbrev-ref HEAD)
 main_dir=$(git worktree list --porcelain | python3 -c '
