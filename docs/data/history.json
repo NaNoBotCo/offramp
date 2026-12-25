@@ -2310,6 +2310,36 @@
     }
    ],
    "confidence": "confirmed"
+  },
+  {
+   "date": "2026-12-23",
+   "era": "now",
+   "title": "Bitcoin behind visible keys: a record 30-day drop",
+   "title_th": "บิตคอยน์ที่กุญแจโชว์บนเชน ลดลงมากที่สุดในรอบ 30 วัน",
+   "what": "Glassnode counts 5.48 million BTC behind keys already visible on the blockchain, 27.2% of supply, down 1.73 million in 30 days, the largest such drop in its data. Binance, Upbit and Coinbase moved coins to addresses whose keys had not been seen. On 17 December Bitcoin developers posted Waystone, a draft for an address type with post-quantum signatures; it has no start date.",
+   "what_th": "Glassnode นับบิตคอยน์ที่กุญแจโชว์บนบล็อกเชนแล้วได้ 5.48 ล้าน BTC หรือ 27.2% ของเหรียญทั้งหมด ลดลง 1.73 ล้านใน 30 วัน มากที่สุดในข้อมูลชุดนี้ Binance, Upbit และ Coinbase ย้ายเหรียญไปที่อยู่ที่กุญแจยังไม่เคยโชว์ วันที่ 17 ธันวาคม นักพัฒนาบิตคอยน์โพสต์ร่าง Waystone เสนอที่อยู่แบบใหม่ที่ใช้ลายเซ็นหลังควอนตัม ยังไม่มีวันเริ่มใช้",
+   "thailand": false,
+   "sources": [
+    {
+     "title": "Bitcoin Quantum Risk: 27.2% of Supply Exposed",
+     "url": "https://quantum.glassnode.com/",
+     "publisher": "Glassnode",
+     "date": "2026-12-23"
+    },
+    {
+     "title": "Bitcoin supply exposed to quantum risk drops by 919,000 BTC as coins move: CryptoQuant",
+     "url": "https://www.theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839",
+     "publisher": "The Block",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "Waystone: Bitcoin cryptography upgrade proposal",
+     "url": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789",
+     "publisher": "Delving Bitcoin",
+     "date": "2026-12-17"
+    }
+   ],
+   "confidence": "confirmed"
   }
  ],
  "prices": [
