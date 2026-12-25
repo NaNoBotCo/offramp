@@ -1,0 +1,97 @@
+{
+ "id": "2026-12-25-bitcoin-visible-keys-record-drop",
+ "date": "2026-12-25",
+ "order": 1,
+ "kind": "long",
+ "title_en": "Bitcoin with its key in plain sight: 36.1% of supply on 3 December, 27.2% on 23 December",
+ "title_th": "บิตคอยน์ที่กุญแจโชว์อยู่บนเชน: 36.1% ของเหรียญทั้งหมดเมื่อ 3 ธันวาคม เหลือ 27.2% เมื่อ 23 ธันวาคม",
+ "dek_en": "Glassnode counts 1.73 million BTC fewer in 30 days, the largest drop on its record. Binance, Upbit and Coinbase moved coins to new addresses. About 1.86 million BTC sit in address types that show the key by design.",
+ "dek_th": "Glassnode นับได้ว่าลดลง 1.73 ล้าน BTC ใน 30 วัน มากที่สุดเท่าที่เคยบันทึก Binance, Upbit และ Coinbase ย้ายเหรียญไปที่อยู่ใหม่ ส่วนอีกราว 1.86 ล้าน BTC อยู่ในที่อยู่แบบที่โชว์กุญแจมาตั้งแต่ต้น",
+ "body_en": [
+  "Most bitcoin addresses hide their public key behind a hash, a one-way fingerprint, until coins are spent from them. After that the key is on the blockchain for anyone to read, and a machine or a method able to break bitcoin's math could work back from it to the private key. No such attack on bitcoin has been shown in public. Glassnode, a firm that reads the chain, counts the coins behind visible keys each day: 7.27 million BTC on 3 December 2026, the highest in its data, and 5.48 million on 23 December. That is 1.79 million BTC fewer in 20 days, and the lowest count since March 2021.",
+  "The move followed the US National Security Agency's advisory of 2 December and the 5 December statement from Anthropic and OpenAI on weaknesses in the math under internet cryptography. CryptoQuant, a second firm with its own count, says Binance moved 340,500 BTC on 6 December and 165,900 more on 11 and 12 December, and Upbit, the Korean exchange, about 200,000 on 10 December. Upbit confirmed the move and gave no amount. Coinbase said on 21 December that 92% of the bitcoin it stores now sits behind unseen keys, with the rest due by 19 January. In Glassnode's data exchanges account for about half of the fall since 3 December: their exposed coins went from 2.46 million BTC to 1.57 million. The largest single day was 17 December, 378,000 BTC, most of it outside the exchange group.",
+  "The new addresses hide the key only until the next spend. The math that signs a bitcoin payment is the same as before. On 17 December Bitcoin developers posted Waystone, a draft for a new address type with two other locks: a larger curve, P-521, and SHRINCS, a signature built on hashes. SHRINCS signatures run from 548 to 5,777 bytes, against 64 bytes for bitcoin's newest type today. The draft gives no start date, and its first post says nothing about freezing old coins.",
+  "Coins on Bitkub or Binance TH sit under addresses the exchange chooses; the reports read for this note name no Thai exchange. Coins in a person's own wallet follow the same rule as Binance's: an address that has only received hides its key, one that has spent shows it, and a Taproot address, starting with bc1p, shows it from the start."
+ ],
+ "body_th": [
+  "ที่อยู่บิตคอยน์ส่วนใหญ่ซ่อนกุญแจสาธารณะไว้หลังแฮช ซึ่งเป็นลายนิ้วมือทางเดียวที่ย้อนกลับไม่ได้ จนกว่าจะมีการจ่ายเหรียญออกจากที่อยู่นั้น หลังจากนั้นกุญแจจะอยู่บนบล็อกเชนให้ใครก็อ่านได้ ถ้ามีเครื่องหรือวิธีที่ถอดคณิตศาสตร์ของบิตคอยน์ได้ ก็คำนวณย้อนจากกุญแจนั้นไปหากุญแจส่วนตัวได้ ตอนนี้ยังไม่มีใครแสดงการโจมตีแบบนี้กับบิตคอยน์ต่อสาธารณะ Glassnode บริษัทที่อ่านข้อมูลบนเชน นับเหรียญที่อยู่หลังกุญแจที่โชว์แล้วทุกวัน วันที่ 3 ธันวาคม 2569 นับได้ 7.27 ล้าน BTC สูงที่สุดในข้อมูลชุดนี้ วันที่ 23 ธันวาคมเหลือ 5.48 ล้าน ลดลง 1.79 ล้าน BTC ใน 20 วัน และต่ำที่สุดนับจากเดือนมีนาคม 2564",
+  "การย้ายเกิดขึ้นหลังประกาศของ NSA หน่วยงานความมั่นคงของสหรัฐฯ เมื่อ 2 ธันวาคม และแถลงการณ์ของ Anthropic กับ OpenAI เมื่อ 5 ธันวาคม เรื่องจุดอ่อนในคณิตศาสตร์ใต้การเข้ารหัสบนอินเทอร์เน็ต CryptoQuant อีกบริษัทที่นับด้วยวิธีของตัวเอง บอกว่า Binance ย้าย 340,500 BTC เมื่อ 6 ธันวาคม และอีก 165,900 BTC ในวันที่ 11 และ 12 ธันวาคม ส่วน Upbit ศูนย์ซื้อขายของเกาหลีใต้ย้ายราว 200,000 BTC เมื่อ 10 ธันวาคม Upbit ยืนยันว่าย้ายจริงแต่ไม่บอกจำนวน Coinbase บอกเมื่อ 21 ธันวาคมว่า 92% ของบิตคอยน์ที่เก็บไว้อยู่หลังกุญแจที่ยังไม่เคยโชว์แล้ว ที่เหลือจะเสร็จภายใน 19 มกราคม ในข้อมูลของ Glassnode ราวครึ่งหนึ่งของที่ลดลงตั้งแต่ 3 ธันวาคมมาจากศูนย์ซื้อขาย เหรียญกลุ่มนี้ที่กุญแจโชว์ลดจาก 2.46 ล้าน BTC เหลือ 1.57 ล้าน วันที่ลดมากที่สุดคือ 17 ธันวาคม 378,000 BTC ส่วนใหญ่อยู่นอกกลุ่มศูนย์ซื้อขาย",
+  "ที่อยู่ใหม่ซ่อนกุญแจได้จนถึงการจ่ายออกครั้งถัดไปเท่านั้น คณิตศาสตร์ที่ใช้เซ็นการจ่ายบิตคอยน์ยังเป็นแบบเดิม วันที่ 17 ธันวาคม นักพัฒนาบิตคอยน์โพสต์ร่างชื่อ Waystone เสนอที่อยู่แบบใหม่ที่ใช้กุญแจอีกสองแบบ คือ P-521 ซึ่งเป็นเส้นโค้งที่ใหญ่กว่าเดิม และ SHRINCS ลายเซ็นที่สร้างจากแฮช ลายเซ็น SHRINCS มีขนาด 548 ถึง 5,777 ไบต์ เทียบกับ 64 ไบต์ของลายเซ็นบิตคอยน์แบบใหม่สุดในวันนี้ ร่างนี้ยังไม่มีวันเริ่มใช้ และโพสต์แรกไม่ได้พูดถึงการแช่แข็งเหรียญเก่า",
+  "เหรียญบน Bitkub หรือ Binance TH อยู่ใต้ที่อยู่ที่ศูนย์ซื้อขายเป็นคนเลือก รายงานที่อ่านสำหรับบันทึกนี้ไม่ได้เอ่ยชื่อศูนย์ซื้อขายไทยรายใด ส่วนเหรียญในกระเป๋าของตัวเองเป็นไปตามกฎเดียวกับของ Binance ที่อยู่ที่เคยรับอย่างเดียวยังซ่อนกุญแจ ที่อยู่ที่เคยจ่ายออกแล้วโชว์กุญแจ และที่อยู่แบบ Taproot ที่ขึ้นต้นด้วย bc1p โชว์กุญแจตั้งแต่แรก"
+ ],
+ "quote_en": "The coins were moved, not sold.",
+ "quote_th": "เหรียญถูกย้าย ไม่ได้ถูกขาย",
+ "quote_by_en": "Julio Moreno, head of research, CryptoQuant",
+ "quote_by_th": "Julio Moreno หัวหน้าฝ่ายวิจัย CryptoQuant",
+ "shape": "step-down",
+ "speed": "weeks",
+ "read_en": "A sudden drop, in weeks, after years of slow climbing. The 27 November note guessed the share would go on rising past 40% by April; it peaked six days later. Glassnode has also recounted: its data now shows 34.5% for 20 May, where its May paper said 30.2%, so most of the rise in that note was in the counting. The guess now: the count goes under 5 million BTC by the end of January, then slows. It rests on who is left. On 13 December CryptoQuant still counted 392,000 exposed BTC at Bitfinex and 215,000 at Kraken; if those two moved as Binance did, the count would be near 4.9 million. Under that is a part that barely moves: 1.10 million BTC credited to Satoshi, bitcoin's unnamed maker, unchanged through December, and about 600,000 more in the same old address type. Large firms moved in days. Coins with no living owner have nobody to move them, and an address change buys time, not a new lock.",
+ "read_th": "ร่วงฉับพลันในหลักสัปดาห์ หลังไต่ขึ้นช้าๆ มาหลายปี บันทึกวันที่ 27 พฤศจิกายนเดาว่าสัดส่วนนี้จะขึ้นต่อจนเกิน 40% ราวเดือนเมษายน แต่กลับถึงจุดสูงสุดในอีกหกวันต่อมา Glassnode ยังนับย้อนหลังใหม่ด้วย ข้อมูลตอนนี้ให้วันที่ 20 พฤษภาคมที่ 34.5% ขณะที่รายงานเดือนพฤษภาคมบอก 30.2% ที่เพิ่มขึ้นในบันทึกนั้นส่วนใหญ่จึงมาจากวิธีนับ การคาดเดาตอนนี้: ตัวเลขจะลงต่ำกว่า 5 ล้าน BTC ภายในสิ้นเดือนมกราคม แล้วช้าลง โดยดูจากว่าเหลือใครบ้าง วันที่ 13 ธันวาคม CryptoQuant ยังนับเหรียญที่กุญแจโชว์ได้ 392,000 BTC ที่ Bitfinex และ 215,000 BTC ที่ Kraken ถ้าสองรายนี้ย้ายแบบเดียวกับ Binance ตัวเลขจะอยู่แถว 4.9 ล้าน ใต้ลงไปคือส่วนที่แทบไม่ขยับ คือ 1.10 ล้าน BTC ที่เชื่อว่าเป็นของ Satoshi ผู้สร้างบิตคอยน์ที่ไม่มีใครรู้ตัวจริง ซึ่งไม่เปลี่ยนเลยตลอดเดือนธันวาคม และอีกราว 600,000 BTC ในที่อยู่แบบเก่าชนิดเดียวกัน บริษัทใหญ่ย้ายเสร็จในไม่กี่วัน เหรียญที่ไม่มีเจ้าของอยู่แล้วไม่มีใครย้ายให้ และการเปลี่ยนที่อยู่คือการซื้อเวลา ยังไม่ใช่กุญแจแบบใหม่",
+ "signal": "btc",
+ "sources": [
+  {
+   "title": "Bitcoin Quantum Risk: 27.2% of Supply Exposed",
+   "url": "https://quantum.glassnode.com/",
+   "publisher": "Glassnode",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Bitcoin supply exposed to quantum risk drops by 919,000 BTC as coins move: CryptoQuant",
+   "url": "https://www.theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839",
+   "publisher": "The Block",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Bitcoin's exposure to future quantum attacks falls by 1.56 million BTC in a month",
+   "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month",
+   "publisher": "CoinDesk",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Coinbase says 92% of its Bitcoin holdings are now quantum resistant",
+   "url": "https://crypto.news/coinbase-says-92-of-its-bitcoin-holdings-are-now-quantum-resistant/",
+   "publisher": "crypto.news",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Upbit confirms large Bitcoin transfers as exchange upgrades cold wallet security",
+   "url": "https://crypto.news/upbit-bitcoin-cold-wallet-migration-quantum-security/",
+   "publisher": "crypto.news",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Waystone: Bitcoin cryptography upgrade proposal",
+   "url": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789",
+   "publisher": "Delving Bitcoin",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Measuring Bitcoin's Quantum-Exposed Supply",
+   "url": "https://research.glassnode.com/measuring-bitcoins-quantum-exposed-supply/",
+   "publisher": "Glassnode Research",
+   "date": "2026-05-20"
+  }
+ ],
+ "links": [
+  {
+   "href": "how/",
+   "en": "How keys and hashes work",
+   "th": "กุญแจและแฮชทำงานอย่างไร"
+  },
+  {
+   "href": "cards/",
+   "en": "Cards and hardware wallets",
+   "th": "บัตรและกระเป๋าฮาร์ดแวร์"
+  },
+  {
+   "href": "intel/",
+   "en": "Intel, with the 27 November and 7 December notes",
+   "th": "บันทึกข่าวกรอง รวมบันทึก 27 พฤศจิกายน และ 7 ธันวาคม"
+  },
+  {
+   "href": "https://nanobotco.github.io/quantum-computing/",
+   "en": "Quantum Computing, plainly",
+   "th": "Quantum Computing, plainly"
+  }
+ ]
+}
